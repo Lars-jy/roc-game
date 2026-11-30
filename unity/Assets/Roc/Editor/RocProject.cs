@@ -202,7 +202,7 @@ namespace Roc.EditorTools
         public static void BuildAndroid()
         {
             EditorUserBuildSettings.buildAppBundle = false;
-            Build(BuildTarget.Android, Output("手机版", "ROC-Android.apk"));
+            Build(BuildTarget.Android, Output("手机版", "ROC-Android（测试版）.apk"));
         }
 
         [MenuItem("R.O.C./导出 iOS 工程")]
