@@ -45,13 +45,28 @@ namespace Roc.EditorTools
 
             var mobile = texture.GetPlatformTextureSettings("Android");
             mobile.overridden = true;
-            bool isCover = assetPath.Contains("/branding/");
-            bool isUi = assetPath.StartsWith("Assets/Resources/Roc/Art/UI/", StringComparison.Ordinal);
-            bool isMaterial = assetPath.StartsWith("Assets/Resources/Roc/Art/materials/", StringComparison.Ordinal);
+            bool isSoftMask = assetPath.Contains("shadow-alpha")
+                || assetPath.Contains("glass-light-scope")
+                || assetPath.Contains("warm-face-regions")
+                || assetPath.Contains("fang-mouth-region");
+            bool isCoverArt = assetPath.Contains("/branding/") && !isSoftMask;
             bool isEnding = assetPath.Contains("/ending-demo/");
-            if (isCover)
+            bool isMaterial = assetPath.StartsWith("Assets/Resources/Roc/Art/materials/", StringComparison.Ordinal);
+            bool isUi = assetPath.StartsWith("Assets/Resources/Roc/Art/UI/", StringComparison.Ordinal);
+            bool isWideScene = assetPath.Contains("/reception/scenes/")
+                || assetPath.Contains("/receipt-window-v1/")
+                || assetPath.Contains("/characters-room-v1/");
+
+            if (isSoftMask)
             {
-                // Keep start screen cover, title lettering & prism layers razor-sharp HD
+                // Smooth shader masks look identical at 512px
+                mobile.maxTextureSize = 512;
+                mobile.format = TextureImporterFormat.ASTC_8x8;
+                mobile.compressionQuality = 50;
+            }
+            else if (isCoverArt || isEnding || isMaterial)
+            {
+                // Maximum native 2048px near-lossless ASTC 4x4 HD for start cover, all 13 PDF docs, and ending video
                 mobile.maxTextureSize = 2048;
                 mobile.format = TextureImporterFormat.ASTC_4x4;
                 mobile.compressionQuality = 85;
@@ -62,17 +77,11 @@ namespace Roc.EditorTools
                 mobile.format = TextureImporterFormat.ASTC_4x4;
                 mobile.compressionQuality = 75;
             }
-            else if (isMaterial)
+            else if (isWideScene)
             {
-                mobile.maxTextureSize = 1024;
+                mobile.maxTextureSize = 2048;
                 mobile.format = TextureImporterFormat.ASTC_6x6;
-                mobile.compressionQuality = 70;
-            }
-            else if (isEnding)
-            {
-                mobile.maxTextureSize = 1024;
-                mobile.format = TextureImporterFormat.ASTC_8x8;
-                mobile.compressionQuality = 55;
+                mobile.compressionQuality = 65;
             }
             else
             {
@@ -87,7 +96,9 @@ namespace Roc.EditorTools
         {
             if (!IsArt) return;
             var audio = (AudioImporter)assetImporter;
-            bool longTrack = assetPath.Contains("/music/") || assetPath.Contains("/ending-demo/");
+            bool isEndingAudio = assetPath.Contains("/ending-demo/");
+            bool isMusic = assetPath.Contains("/music/");
+            bool longTrack = isMusic || isEndingAudio;
             var choice = audio.defaultSampleSettings;
             choice.loadType = longTrack ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad;
             choice.compressionFormat = AudioCompressionFormat.Vorbis;
@@ -96,15 +107,15 @@ namespace Roc.EditorTools
             audio.defaultSampleSettings = choice;
             audio.loadInBackground = longTrack;
 
-            // Balanced mobile audio (~47-48 MB total APK) without affecting PC quality
-            if (!longTrack) audio.forceToMono = true;
+            // Keep ending soundtrack stereo HD; use valid 22050 Hz mono Vorbis on mobile for BGM & voice to fit full 2048px ASTC 4x4 visuals under ~48 MB
+            audio.forceToMono = !isEndingAudio;
             var android = new AudioImporterSampleSettings
             {
                 loadType = longTrack ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad,
                 compressionFormat = AudioCompressionFormat.Vorbis,
-                quality = longTrack ? .20f : .24f,
+                quality = isEndingAudio ? .28f : isMusic ? .16f : .20f,
                 sampleRateSetting = AudioSampleRateSetting.OverrideSampleRate,
-                sampleRateOverride = longTrack ? 32000u : 22050u
+                sampleRateOverride = isEndingAudio ? 44100u : 22050u
             };
             audio.SetOverrideSampleSettings("Android", android);
         }
