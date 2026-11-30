@@ -1,0 +1,1927 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1410a341bafe8bc44b030a36c16e46a8, type: 3}
+  m_Name: NotebookCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Roc.NotebookCatalogAsset
+  cards:
+  - id: company
+    title: "\u91D1\u9F0E\u8D22\u5BCC"
+    subtitle: 
+    type: organization
+    category: "\u673A\u6784"
+    art: investigation-v1/project-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u91D1\u9F0E\u8D22\u5BCC"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-company
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u9080\u8BF7\u51FD\u53D1\u8D77\u673A\u6784\uFF1A\u91D1\u9F0E\u8D22\u5BCC\u5BA2\u6237\u670D\u52A1\u7EC4\u3002\u4F1A\u9762\u5730\u70B9\u4E3A\u91D1\u9F0E\u5927\u53A6\u7684\u91D1\u9F0E\u8D22\u5BCC\u4F1A\u5BA2\u5BA4\uFF0C\u672C\u6B21\u4EA4\u6D41\u4ECB\u7ECD\u201C\u7A33\u76C8\u8BA1\u5212\u201D\u3002"
+        heading: []
+        rows: []
+  - id: invitation
+    title: "\u9080\u8BF7\u51FD"
+    subtitle: "\u8FD9\u5C01\u4FE1\u628A\u6211\u5E26\u5230\u4E86\u54EA\u91CC"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/invitation-v1
+    unlockQuestions: []
+    questions:
+    - id: invitation-1
+      prompt: "\u8C01\u53D1\u51FA\u4E86\u8FD9\u5C01\u9080\u8BF7\uFF1F"
+      type: link
+      hint: "\u770B\u9080\u8BF7\u51FD\u7684\u62AC\u5934\u4E0E\u843D\u6B3E\u3002"
+      result: "\u9080\u8BF7\u7531\u91D1\u9F0E\u8D22\u5BCC\u5BA2\u6237\u670D\u52A1\u7EC4\u53D1\u51FA\u3002"
+      allowed:
+      - company
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: invitation-2
+      prompt: "\u662F\u8C01\u63A8\u8350\u4E86\u6211\uFF1F"
+      type: link
+      hint: "\u770B\u9080\u8BF7\u51FD\u4E2D\u7684\u63A8\u8350\u4EBA\u3002"
+      result: "\u5468\u5C9A\u5F15\u8350\u4E3B\u89D2\u3002"
+      allowed:
+      - zhou
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: invitation-3
+      prompt: "\u8C01\u8D1F\u8D23\u63A5\u5F85\u6211\uFF1F"
+      type: link
+      hint: "\u770B\u4F1A\u9762\u5B89\u6392\u4E2D\u7684\u63A5\u5F85\u4EBA\u5458\u3002"
+      result: "\u5BA2\u6237\u7ECF\u7406\u9646\u8861\u8D1F\u8D23\u63A5\u5F85\u3002"
+      allowed:
+      - lu
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: invitation-4
+      prompt: "\u9080\u8BF7\u6211\u4E86\u89E3\u4EC0\u4E48\uFF1F"
+      type: link
+      hint: "\u770B\u9080\u8BF7\u51FD\u7684\u4F1A\u9762\u4E3B\u9898\u3002"
+      result: "\u672C\u6B21\u4F1A\u9762\u4ECB\u7ECD\u7A33\u76C8\u8BA1\u5212\u3002"
+      allowed:
+      - project
+      maximum: 1
+      expected: 0
+      fields: []
+    record:
+      title: "\u79C1\u4EBA\u6295\u8D44\u4EA4\u6D41\u9080\u8BF7\u51FD"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC \xB7 \u8D44\u6599\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-INV
+      sections:
+      - kind: text
+        title: "\u5C0A\u656C\u7684\u53D7\u9080\u5609\u5BBE"
+        text: "\u7ECF\u5468\u5C9A\u5973\u58EB\u63A8\u8350\uFF0C\u8BDA\u9080\u60A8\u8385\u4E34\u91D1\u9F0E\u8D22\u5BCC\uFF0C\u53C2\u52A0\u201C\u7A33\u76C8\u8BA1\u5212\u201D\u4E13\u573A\u6295\u8D44\u4EA4\u6D41\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u63A5\u5F85\u5B89\u6392"
+        text: "\u672C\u6B21\u4F1A\u9762\u7531\u5BA2\u6237\u7ECF\u7406\u9646\u8861\u5148\u751F\u63A5\u5F85\uFF0C\u4E3A\u60A8\u4ECB\u7ECD\u9879\u76EE\u8FD0\u4F5C\u3001\u6536\u76CA\u5206\u914D\u53CA\u8BA4\u8D2D\u5B89\u6392\uFF0C\u9879\u76EE\u8BF4\u660E\u53CA\u8BA4\u8D2D\u8D44\u6599\u5C06\u4E8E\u4F1A\u9762\u65F6\u63D0\u4F9B\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u4F1A\u9762\u5730\u70B9"
+        text: "\u91D1\u9F0E\u5927\u53A6 \xB7 \u91D1\u9F0E\u8D22\u5BCC\u4F1A\u5BA2\u5BA4"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u843D\u6B3E"
+        text: "\u91D1\u9F0E\u8D22\u5BCC\n\u5BA2\u6237\u670D\u52A1\u7EC4"
+        heading: []
+        rows: []
+  - id: zhou
+    title: "\u5468\u5C9A"
+    subtitle: "\u670B\u53CB \xB7 \u8BA4\u8D2D\u5BA2\u6237"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/zhou-v1
+    unlockQuestions: []
+    questions:
+    - id: zhou-1
+      prompt: "\u5979\u4E3A\u4EC0\u4E48\u5411\u6211\u63A8\u8350\u9879\u76EE\uFF1F"
+      type: link
+      hint: "\u56DE\u770B\u5468\u5C9A\u4ECB\u7ECD\u81EA\u5DF1\u7ECF\u5386\u65F6\u7684\u8BF4\u6CD5\u3002"
+      result: "\u5979\u8FDE\u7EED\u6536\u5230\u94B1\uFF0C\u56E0\u6B64\u76F8\u4FE1\u9879\u76EE\u3002"
+      allowed:
+      - zhou-income
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: zhou-2
+      prompt: "\u4E09\u4E2A\u6708\u5B9E\u9645\u6536\u5230\u4E86\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u6309\u56DE\u5355\u65E5\u671F\u5206\u671F\uFF0C\u518D\u6838\u5BF9\u5408\u8BA1\u3002"
+      result: "\u4E09\u4E2A\u6708\u5404\u6536\u52304,800\u5143\uFF0C\u7D2F\u8BA114,400\u5143\u3002"
+      allowed:
+      - D03
+      maximum: 1
+      expected: 0
+      fields:
+      - id: period
+        label: "\u6BCF\u671F"
+        unit: "\u5143"
+        expected: 4800
+      - id: total
+        label: "\u7D2F\u8BA1\u5171"
+        unit: "\u5143"
+        expected: 14400
+    - id: zhou-3
+      prompt: "\u5979\u7684\u516D\u4E07\u672C\u91D1\u73B0\u5728\u5728\u54EA\uFF1F"
+      type: link
+      hint: "\u5BF9\u7167\u8BA4\u8D2D\u767B\u8BB0\u4E2D\u7684\u5B58\u7EED\u672C\u91D1\u4E0E\u5979\u7684\u56DE\u7B54\u3002"
+      result: "\u540D\u4E49\u8BA4\u8D2D\u672C\u91D1\u4ECD\u5728\u7A33\u76C8\u8BA1\u5212\u4E2D\uFF0C\u5C1A\u672A\u7ED3\u6E05\u6216\u9000\u56DE\u672C\u4EBA\u3002\u4E0D\u80FD\u636E\u6B64\u65AD\u5B9A\u5E73\u53F0\u53E6\u5B58\u6709\u5B8C\u6574\u516D\u4E07\u5143\u73B0\u91D1\u3002"
+      allowed:
+      - D09
+      - zhou-principal
+      maximum: 2
+      expected: 0
+      fields: []
+    - id: zhou-4
+      prompt: "\u5979\u5BF9\u9879\u76EE\u7684\u4E86\u89E3\u7A0B\u5EA6"
+      type: link
+      hint: "\u56DE\u770B\u5979\u5BF9\u5177\u4F53\u4EA4\u6613\u7684\u56DE\u7B54\u3002"
+      result: "\u5979\u77E5\u9053\u81EA\u5DF1\u7684\u5230\u8D26\u7ECF\u5386\uFF0C\u5BF9\u5177\u4F53\u4EA4\u6613\u53CA\u516C\u53F8\u7ECF\u8425\u60C5\u51B5\u5E76\u4E0D\u6E05\u695A\u3002"
+      allowed:
+      - zhou-knowledge
+      maximum: 1
+      expected: 0
+      fields: []
+    record:
+      title: "\u5468\u5C9A"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-zhou
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "\u670B\u53CB \xB7 \u8BA4\u8D2D\u5BA2\u6237"
+        heading: []
+        rows: []
+  - id: lu
+    title: "\u9646\u8861"
+    subtitle: "\u5BA2\u6237\u7ECF\u7406"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/lu-v1
+    unlockQuestions: []
+    questions:
+    - id: lu-1
+      prompt: "\u4ED6\u5728\u8FD9\u6B21\u4F1A\u9762\u4E2D\u662F\u4EC0\u4E48\u8EAB\u4EFD\uFF1F"
+      type: link
+      hint: "\u67E5\u9605\u9080\u8BF7\u51FD\u7684\u63A5\u5F85\u5B89\u6392\u3002"
+      result: "\u5BA2\u6237\u7ECF\u7406\u3001\u9879\u76EE\u63A5\u5F85\u4EBA\u3002"
+      allowed:
+      - invitation
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: lu-2
+      prompt: "\u4ED6\u4ECB\u7ECD\u7684\u6708\u7EA6\u5B9A\u6536\u76CA\u662F\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u5BF9\u7167\u4EA7\u54C1\u8BF4\u660E\u4E0E\u534F\u8BAE\u4E2D\u7684\u6536\u76CA\u6BD4\u4F8B\u3002"
+      result: "\u6708\u7EA6\u5B9A\u6536\u76CA\u4E3A8%\uFF1B\u8FD9\u662F\u9879\u76EE\u6761\u6B3E\u4E2D\u7684\u7EA6\u5B9A\u3002"
+      allowed:
+      - D01
+      - D02
+      maximum: 2
+      expected: 0
+      fields:
+      - id: rate
+        label: "\u6BCF\u6708"
+        unit: '%'
+        expected: 8
+    - id: lu-3
+      prompt: "\u4ED6\u58F0\u79F0\u9879\u76EE\u9760\u4EC0\u4E48\u8D5A\u94B1\uFF1F"
+      type: link
+      hint: "\u56DE\u770B\u4ED6\u5BF9\u6536\u76CA\u6765\u6E90\u7684\u4ECB\u7ECD\u3002"
+      result: "\u9646\u8861\u79F0\u56E2\u961F\u901A\u8FC7\u4EF7\u5DEE\u4EA4\u6613\u4EA7\u751F\u6536\u76CA\u3002\u6B64\u5904\u8BB0\u5F55\u4ED6\u7684\u8BF4\u6CD5\u3002"
+      allowed:
+      - lu-pitch
+      maximum: 1
+      expected: 0
+      fields: []
+    record:
+      title: "\u9646\u8861"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-lu
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "\u5BA2\u6237\u7ECF\u7406"
+        heading: []
+        rows: []
+  - id: project
+    title: "\u7A33\u76C8\u8BA1\u5212"
+    subtitle: "JD-01 \xB7 \u7ECF\u8425\u6838\u9A8C"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/project-v1
+    unlockQuestions: []
+    questions:
+    - id: project-1
+      prompt: "\u6708\u62A5\u58F0\u79F0\u6BCF\u671F\u8D5A\u4E86\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u770B1\u20143\u6708\u7684\u201C\u53EF\u5206\u914D\u7ECF\u8425\u6536\u76CA\u201D\u884C\u3002"
+      result: "\u6708\u62A5\u5217\u793A\u6BCF\u671F\u53EF\u5206\u914D\u7ECF\u8425\u6536\u76CA8,000\u5143\uFF0C\u4E09\u671F24,000\u5143\u3002"
+      allowed:
+      - D04
+      maximum: 1
+      expected: 0
+      fields:
+      - id: period
+        label: "\u6BCF\u671F"
+        unit: "\u5143"
+        expected: 8000
+      - id: total
+        label: "\u4E09\u671F\u5171"
+        unit: "\u5143"
+        expected: 24000
+    - id: project-2
+      prompt: "\u5B9E\u9645\u6838\u9A8C\u51FA\u7684\u7ECF\u8425\u5229\u6DA6\u662F\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u786E\u8BA4\u6838\u9A8C\u7684\u9879\u76EE\u3001\u671F\u95F4\u4E0E\u7ECF\u8425\u5229\u6DA6\u680F\u76EE\u3002"
+      result: "\u540C\u9879\u76EE\u3001\u540C\u671F\u95F4\u7684\u4E1A\u52A1\u4E0E\u8D26\u7C3F\u6838\u9A8C\u7ED3\u679C\u4E3A0\u5143\u3002"
+      allowed:
+      - D05
+      maximum: 1
+      expected: 0
+      fields:
+      - id: profit
+        label: "\u4E09\u671F\u5171"
+        unit: "\u5143"
+        expected: 0
+    - id: project-3
+      prompt: "\u6708\u62A5\u7684\u7ECF\u8425\u6536\u76CA\u4E0E\u4E1A\u52A1\u6838\u9A8C\u76F8\u7B26\u5417\uFF1F"
+      type: boolean
+      hint: "\u4E24\u4EFD\u6750\u6599\u662F\u5426\u5728\u8C08\u540C\u4E00\u9879\u76EE\u3001\u540C\u4E00\u671F\u95F4\u548C\u540C\u4E00\u79CD\u6536\u76CA\uFF1F"
+      result: "\u540C\u9879\u76EE\u3001\u540C\u671F\u95F4\u7684\u4E24\u4EFD\u8BB0\u5F55\u4E0D\u76F8\u7B26\u3002"
+      allowed:
+      - D04
+      - D05
+      maximum: 2
+      expected: 0
+      fields: []
+    record:
+      title: "\u7A33\u76C8\u8BA1\u5212"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-project
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "JD-01 \xB7 \u7ECF\u8425\u6838\u9A8C"
+        heading: []
+        rows: []
+  - id: lin
+    title: "\u6797\u4E54"
+    subtitle: "\u4ED8\u6B3E\u8D44\u6599\u6838\u5BF9"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/lin-v1
+    unlockQuestions: []
+    questions:
+    - id: lin-1
+      prompt: "\u5979\u5728\u516C\u53F8\u7684\u804C\u4F4D"
+      type: link
+      hint: "\u56DE\u770B\u6797\u4E54\u7684\u8EAB\u4EFD\u8BB0\u5F55\u3002"
+      result: "\u8D22\u52A1\u7ECF\u529E\u3002\u8FD9\u4E2A\u804C\u4F4D\u672C\u8EAB\u4E0D\u8BC1\u660E\u5979\u62E5\u6709\u6700\u7EC8\u5BA1\u6279\u6743\u6216\u77E5\u6089\u5168\u90E8\u5B89\u6392\u3002"
+      allowed:
+      - lin-role
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: lin-2
+      prompt: "\u622A\u81F33\u670831\u65E5\uFF0C\u4E19\u672A\u9010\u6708\u9886\u5230960\u5143\uFF0C\u5DF2\u62D6\u6B20\u5417\uFF1F"
+      type: boolean
+      hint: "\u5148\u6838\u5BF9\u4E19\u7684\u6279\u6B21\u3001\u9501\u5B9A\u671F\u9650\u548C\u7EA6\u5B9A\u652F\u4ED8\u65E5\u3002"
+      result: "\u5C1A\u672A\u52304\u67081\u65E5\u7EA6\u5B9A\u652F\u4ED8\u65E5\uFF0C\u4E0D\u80FD\u636E\u6B64\u8BA4\u5B9A\u62D6\u6B20\u3002"
+      allowed:
+      - D02
+      - D09
+      maximum: 2
+      expected: 0
+      fields: []
+    - id: lin-3
+      prompt: "\u4E19\u7EA6\u5B9A4\u67081\u65E5\u5E94\u7ED3\u7B97\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u533A\u5206\u5230\u671F\u672C\u91D1\u3001\u7D2F\u8BA1\u6536\u76CA\u4E0E\u8BA1\u5212\u5408\u8BA1\u3002"
+      result: "\u7EA6\u5B9A\u672C\u91D112,000\u5143\u53CA\u7D2F\u8BA1\u6536\u76CA2,880\u5143\uFF0C\u5408\u8BA114,880\u5143\uFF1B\u5E94\u4ED8\u4E0D\u7B49\u4E8E\u5B9E\u9645\u5DF2\u4ED8\u3002"
+      allowed:
+      - D02
+      - D12A
+      maximum: 2
+      expected: 0
+      fields:
+      - id: principal
+        label: "\u672C\u91D1"
+        unit: "\u5143"
+        expected: 12000
+      - id: interest
+        label: "\u7D2F\u8BA1\u6536\u76CA"
+        unit: "\u5143"
+        expected: 2880
+      - id: total
+        label: "\u672C\u606F\u5171"
+        unit: "\u5143"
+        expected: 14880
+    record:
+      title: "\u6797\u4E54"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-lin
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "\u4ED8\u6B3E\u8D44\u6599\u6838\u5BF9"
+        heading: []
+        rows: []
+  - id: accounts
+    title: "C\u6237\u4E0EM\u6237"
+    subtitle: "\u5386\u53F21\u20143\u6708 \xB7 \u622A\u81F33\u670831\u65E5"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/accounts-v1
+    unlockQuestions: []
+    questions:
+    - id: accounts-1
+      prompt: "\u4E24\u4E2A\u8D26\u6237\u5C5E\u4E8E\u8C01\uFF1F"
+      type: link
+      hint: "\u6838\u5BF9\u8D26\u6237\u540D\u79F0\u53CA\u63A7\u5236\u5173\u7CFB\u3002"
+      result: "C\u6237\u3001M\u6237\u5747\u5C5E\u4E8E\u91D1\u9F0E\u8D22\u5BCC\u5E73\u53F0\uFF0C\u73B0\u6709\u8D44\u6599\u6CA1\u6709\u8BC1\u660E\u9646\u8861\u4E2A\u4EBA\u63A7\u5236\u8D26\u6237\u3002"
+      allowed:
+      - D06
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: accounts-2
+      prompt: "C\u6237\u8F6C\u7ED9M\u6237\u76847,000\u5143\uFF0C\u662F\u65B0\u589E\u5229\u6DA6\u5417\uFF1F"
+      type: boolean
+      hint: "\u5148\u5BF9\u540C\u4E00\u7B14TRF\u6267\u884C\u53F7\uFF0C\u518D\u770B\u4E24\u6237\u5F52\u5C5E\u3002"
+      result: "\u8FD9\u662F\u5E73\u53F0\u5185\u90E8\u5212\u8F6C\uFF0C\u4E0D\u4EA7\u751F\u65B0\u589E\u5229\u6DA6\u6216\u8D44\u4EA7\u3002"
+      allowed:
+      - D06
+      - D07
+      - D08
+      maximum: 3
+      expected: 0
+      fields: []
+    - id: accounts-3
+      prompt: "\u622A\u6B62\u65E5\u4E24\u6237\u5408\u8BA1\u8FD8\u6709\u591A\u5C11\u94B1\uFF1F"
+      type: number
+      hint: "\u540C\u4E00\u622A\u6B62\u65E5\u7684\u4F59\u989D\u5408\u8BA1\uFF0C\u4E0D\u8981\u518D\u52A0\u5185\u90E8\u8F6C\u51FA\u8BB0\u5F55\u3002"
+      result: "C\u62370\u5143\u3001M\u62377,000\u5143\uFF0C\u4E24\u6237\u5408\u8BA17,000\u5143\u3002"
+      allowed:
+      - D07
+      - D08
+      maximum: 2
+      expected: 0
+      fields:
+      - id: c
+        label: "C\u6237"
+        unit: "\u5143"
+        expected: 0
+      - id: m
+        label: "M\u6237"
+        unit: "\u5143"
+        expected: 7000
+      - id: total
+        label: "\u4E24\u6237\u5171"
+        unit: "\u5143"
+        expected: 7000
+    - id: accounts-4
+      prompt: "\u5408\u540C\u4E0E\u672C\u671F\u5165\u6B3E\u7684\u5341\u4E07\u5143\u5DEE\u989D\uFF0C\u80FD\u76F4\u63A5\u7B97\u672C\u671F\u5931\u8E2A\u5417\uFF1F"
+      type: boolean
+      hint: "\u5206\u522B\u6838\u5BF9\u5408\u540C\u5B58\u7EED\u91D1\u989D\u4E0E\u6D41\u6C34\u8D77\u6B62\u671F\u95F4\u3002"
+      result: "\u5B58\u7EED\u5408\u540C\u4E0E\u672C\u671F\u5165\u6B3E\u7684\u5BF9\u8C61\u3001\u671F\u95F4\u4E0D\u540C\uFF0C\u4E0D\u80FD\u76F4\u63A5\u76F8\u51CF\u8BA4\u5B9A\u672C\u671F\u5931\u8E2A\u3002"
+      allowed:
+      - D09
+      - D07
+      maximum: 2
+      expected: 0
+      fields: []
+    - id: accounts-5
+      prompt: "\u540C\u622A\u6B62\u65E5\u6838\u5B9E\u5230\u7684\u8D44\u91D1\u548C\u9879\u76EE\u8D44\u4EA7\u5171\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u770B\u5386\u53F2\u8D44\u4EA7\u6838\u5BF9\u8868\u7684\u622A\u6B62\u65E5\u4E0E\u5B8C\u6574\u6838\u5BF9\u8303\u56F4\u3002"
+      result: "\u622A\u81F33\u670831\u65E5\uFF0C\u5DF2\u6838\u5B9E\u8D44\u91D1\u53CA\u9879\u76EE\u8D44\u4EA7\u5408\u8BA17,000\u5143\u3002"
+      allowed:
+      - D13
+      maximum: 1
+      expected: 0
+      fields:
+      - id: assets
+        label: "\u5408\u8BA1"
+        unit: "\u5143"
+        expected: 7000
+    record:
+      title: "C\u6237\u4E0EM\u6237"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-accounts
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "\u5386\u53F21\u20143\u6708 \xB7 \u622A\u81F33\u670831\u65E5"
+        heading: []
+        rows: []
+  - id: payouts
+    title: "\u65E7\u5BA2\u6237\u4ED8\u6B3E"
+    subtitle: "\u4ECE\u5165\u6B3E\u8FFD\u5230\u5B9E\u9645\u4ED8\u6B3E"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/payouts-v1
+    unlockQuestions: []
+    questions:
+    - id: payouts-1
+      prompt: "\u4E09\u671F\u65B0\u5BA2\u6237\u8BA4\u8D2D\u6B3E\u8FDB\u5165C\u6237\uFF0C\u5171\u591A\u5C11\uFF1F"
+      type: number
+      hint: "\u6838\u5BF9IN\u6267\u884C\u53F7\u548C\u76F8\u5E94\u7684\u8BA4\u8D2D\u8D44\u91D1\u767B\u8BB0\u3002"
+      result: "\u4E09\u671F\u65B0\u8BA4\u8D2D\u6B3E\u517131,000\u5143\u8FDB\u5165C\u6237\u3002"
+      allowed:
+      - D06
+      - D07
+      maximum: 2
+      expected: 0
+      fields:
+      - id: total
+        label: "\u4E09\u671F\u5171"
+        unit: "\u5143"
+        expected: 31000
+    - id: payouts-2
+      prompt: "\u4E09\u671F\u65E7\u5BA2\u6237\u5B9E\u9645\u6536\u5230\u591A\u5C11\u6536\u76CA\u6B3E\uFF1F"
+      type: number
+      hint: "\u6309\u5BA2\u6237\u548C\u4E09\u671F\u5230\u8D26\u91D1\u989D\u6C47\u603B\u3002"
+      result: "\u5468\u5C9A14,400\u5143\u3001\u9648\u5CB39,600\u5143\uFF0C\u65E7\u5BA2\u6237\u5408\u8BA124,000\u5143\u3002"
+      allowed:
+      - D11
+      maximum: 1
+      expected: 0
+      fields:
+      - id: zhou
+        label: "\u5468\u5C9A"
+        unit: "\u5143"
+        expected: 14400
+      - id: chen
+        label: "\u9648\u5CB3"
+        unit: "\u5143"
+        expected: 9600
+      - id: total
+        label: "\u5408\u8BA1"
+        unit: "\u5143"
+        expected: 24000
+    - id: payouts-3
+      prompt: "\u54EA\u4E9B\u6750\u6599\u80FD\u8FFD\u51FA\u65E7\u5BA2\u6237\u6536\u76CA\u7684\u4ED8\u6B3E\u6765\u6E90\uFF1F"
+      type: link
+      hint: "\u5B8C\u6574\u6765\u6E90\u548C\u4ED8\u6B3E\u7528\u9014\u9700\u8981\u4E24\u7AEF\u5BF9\u5E94\uFF0C\u6267\u884C\u53F7\u8981\u80FD\u5BF9\u4E0A\u3002"
+      result: "\u5B8C\u6574C\u6237\u6D41\u6C34\u7ED3\u5408\u4ED8\u6B3E\u6307\u4EE4\u6216\u5B9E\u9645\u5230\u8D26\u6C47\u603B\uFF0C\u53EF\u8FFD\u5230\u65B0\u8BA4\u8D2D\u6B3E\u88AB\u7528\u4E8E\u652F\u4ED8\u65E7\u5BA2\u6536\u76CA\u3002"
+      allowed:
+      - D07
+      - D10
+      - D11
+      maximum: 2
+      expected: 0
+      fields: []
+    record:
+      title: "\u65E7\u5BA2\u6237\u4ED8\u6B3E"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-payouts
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "\u4ECE\u5165\u6B3E\u8FFD\u5230\u5B9E\u9645\u4ED8\u6B3E"
+        heading: []
+        rows: []
+  - id: crisis
+    title: "\u4ED8\u6B3E\u5EF6\u671F"
+    subtitle: "\u91CD\u65B0\u5BA1\u89C6\u89E3\u91CA\u4E0E\u8FFD\u52A0"
+    type: task
+    category: "\u8C03\u67E5"
+    art: investigation-v1/crisis-v1
+    unlockQuestions: []
+    questions:
+    - id: crisis-1
+      prompt: "\u901A\u77E5\u7ED9\u5EF6\u671F\u7684\u89E3\u91CA\u662F\u4EC0\u4E48\uFF1F"
+      type: link
+      hint: "\u5148\u67E5\u770B\u5B9E\u9645\u9001\u8FBE\u901A\u77E5\u7684\u8BF4\u660E\u3002"
+      result: "\u901A\u77E5\u79F0\u7CFB\u7EDF\u8C03\u6574\u3002\u6B64\u5904\u53EA\u8BB0\u5F55\u901A\u77E5\u7ED9\u51FA\u7684\u89E3\u91CA\u3002"
+      allowed:
+      - D12B
+      maximum: 1
+      expected: 0
+      fields: []
+    - id: crisis-2
+      prompt: "\u7CFB\u7EDF\u8C03\u6574\u80FD\u6D88\u9664\u5DF2\u7ECF\u6838\u5B9E\u7684\u4ED8\u6B3E\u6765\u6E90\u77DB\u76FE\u5417\uFF1F"
+      type: boolean
+      hint: "\u628A\u901A\u77E5\u89E3\u91CA\u4E0E\u5148\u524D\u7684\u7ECF\u8425\u3001\u4ED8\u6B3E\u6838\u5BF9\u5206\u522B\u6BD4\u8F83\u3002"
+      result: "\u7CFB\u7EDF\u8C03\u6574\u6CA1\u6709\u56DE\u7B54\u7ECF\u8425\u6536\u76CA\u4E0E\u5DF2\u6838\u5B9E\u4ED8\u6B3E\u6765\u6E90\u4E4B\u95F4\u7684\u77DB\u76FE\u3002"
+      allowed:
+      - D12B
+      - conclusion-business
+      - conclusion-payment
+      maximum: 3
+      expected: 0
+      fields: []
+    - id: crisis-3
+      prompt: "\u8FFD\u52A0\u8BA4\u8D2D\u80FD\u4FDD\u8BC1\u672C\u91D1\u4F18\u5148\u9000\u51FA\u5417\uFF1F"
+      type: boolean
+      hint: "\u6838\u5BF9\u79C1\u4EBA\u9080\u8BF7\u548C\u672C\u4EBA\u6761\u6B3E\u5BF9\u8FFD\u52A0\u3001\u9000\u51FA\u7684\u5206\u522B\u7EA6\u5B9A\u3002"
+      result: "\u8FFD\u52A0\u4E0E\u9000\u51FA\u5206\u522B\u529E\u7406\uFF0C\u6CA1\u6709\u4F18\u5148\u9000\u672C\u4FDD\u8BC1\u3002"
+      allowed:
+      - private-invitation
+      - P01
+      maximum: 2
+      expected: 0
+      fields: []
+    record:
+      title: "\u4ED8\u6B3E\u5EF6\u671F"
+      issuer: "\u8C03\u67E5\u5DE5\u4F5C\u53F0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-crisis
+      sections:
+      - kind: text
+        title: "\u8C03\u67E5\u5BF9\u8C61"
+        text: "\u91CD\u65B0\u5BA1\u89C6\u89E3\u91CA\u4E0E\u8FFD\u52A0"
+        heading: []
+        rows: []
+  - id: D01
+    title: "\u4EA7\u54C1\u8BF4\u660E"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u7A33\u76C8\u8BA1\u5212\u4EA7\u54C1\u8BF4\u660E\u53CA\u8BA4\u8D2D\u9080\u7EA6"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC"
+      date: "4\u67081\u65E5"
+      number: JD-SY-INV-01
+      sections:
+      - kind: text
+        title: "\u4EA7\u54C1\u8BF4\u660E"
+        text: "\u672C\u8BA1\u5212\u56F4\u7ED5JD-01\u4EF7\u5DEE\u4EA4\u6613\u9879\u76EE\u8FD0\u884C\u3002\u5E73\u53F0\u58F0\u79F0\u91C7\u7528\u4E13\u4E1A\u4EA4\u6613\u6A21\u578B\uFF0C\u53EF\u5728\u5E02\u573A\u6DA8\u8DCC\u4E2D\u6301\u7EED\u53D6\u5F97\u6536\u76CA\uFF0C\u5E76\u6309\u6708\u5411\u5BA2\u6237\u652F\u4ED8\u56FA\u5B9A8%\u7684\u6536\u76CA\uFF1B\u5E73\u53F0\u540C\u65F6\u4F5C\u51FA\u672C\u91D1\u5B89\u5168\u627F\u8BFA\u3002"
+        heading: []
+        rows: []
+      - kind: table
+        title: "\u4EA7\u54C1\u8981\u7D20"
+        text: 
+        heading:
+        - "\u9879\u76EE"
+        - "\u5185\u5BB9"
+        rows:
+        - cells:
+          - "\u4EA7\u54C1\u540D\u79F0"
+          - "\u7A33\u76C8\u8BA1\u5212"
+        - cells:
+          - "\u9879\u76EE\u7F16\u53F7"
+          - JD-01
+        - cells:
+          - "\u6295\u5165\u65B9\u5F0F"
+          - "\u5BA2\u6237\u81EA\u884C\u9009\u62E9\u8BA4\u8D2D\u91D1\u989D"
+        - cells:
+          - "\u6536\u76CA\u6765\u6E90"
+          - "JD-01\u9879\u76EE\u5B9E\u9645\u7ECF\u8425\u6210\u679C\uFF08\u5E73\u53F0\u8BF4\u660E\uFF09"
+        - cells:
+          - "\u5BA3\u4F20\u6536\u76CA"
+          - "\u6BCF\u6708\u56FA\u5B9A8%"
+        - cells:
+          - "\u670D\u52A1\u7A97\u53E3"
+          - "\u4E03\u53F7\u4E1A\u52A1\u67DC\u53F0"
+      - kind: text
+        title: "\u529E\u7406\u4E8B\u9879"
+        text: "\u5BA2\u6237\u53EF\u5148\u67E5\u770B\u5408\u540C\u4E0E\u9879\u76EE\u8D44\u6599\u3002\u65E7\u5BA2\u53EF\u63D0\u4EA4\u9000\u51FA\u7533\u8BF7\uFF0C\u5B9E\u9645\u652F\u4ED8\u6309\u5F53\u671F\u5151\u4ED8\u5B89\u6392\u5904\u7406\uFF1B\u4F53\u9A8C\u6279\u6B21\u53E6\u89C1\u300A\u6708\u7ED3\u4F53\u9A8C\u6279\u6B21\u8BA4\u8D2D\u786E\u8BA4\u4E66\u300B\u3002\u8D44\u6599\u9012\u9001\u53EF\u9009\u62E9\u7EB8\u8D28\u526F\u672C\u6216\u67DC\u53F0\u67E5\u9605\u3002"
+        heading: []
+        rows: []
+  - id: D02
+    title: "\u8BA4\u8D2D\u534F\u8BAE"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u8BA4\u8D2D\u4E0E\u6536\u76CA\u5206\u914D\u534F\u8BAE\uFF08\u8282\u9009\uFF09"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC"
+      date: "3\u670831\u65E5"
+      number: JD-AG-01
+      sections:
+      - kind: text
+        title: "\u7B2C\u4E00\u6761 \u9879\u76EE\u53CA\u8D26\u6237"
+        text: "\u672C\u8BA1\u5212\u62AB\u9732\u7684\u552F\u4E00\u6295\u8D44\u9879\u76EE\u4E3AJD-01\u4EF7\u5DEE\u4EA4\u6613\u3002\u5E73\u53F0\u5BF9\u5BA2\u8BF4\u660E\u7684\u201C\u6295\u8D44\u6536\u76CA\u201D\u6765\u81EA\u8BE5\u9879\u76EE\u5B9E\u9645\u7ECF\u8425\u6210\u679C\u3002\u8BA4\u8D2D\u4E0E\u5151\u4ED8\u7ECF\u5E73\u53F0\u63A7\u5236\u7684C\u6237\u3001M\u6237\u529E\u7406\uFF1B\u8D26\u6237\u8131\u654F\u4FE1\u606F\u89C1\u8D26\u6237\u6838\u5BF9\u5355\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u7B2C\u4E8C\u6761 \u6536\u76CA\u7EA6\u5B9A"
+        text: "\u65E7\u5BA2\u7EC4\u6309\u5B58\u7EED\u8BA4\u8D2D\u672C\u91D1\u6BCF\u67088%\u652F\u4ED8\u7EA6\u5B9A\u6536\u76CA\u3002\u65B0\u5BA2\u4E19\u3001\u4E01\u3001\u620A\u5206\u522B\u81EA\u8BA4\u8D2D\u65E5\u8D77\u9501\u5B9A\u4E09\u4E2A\u6708\uFF0C\u6536\u76CA\u6309\u67088%\u5355\u5229\u7D2F\u8BA1\uFF0C\u5230\u671F\u4E0E\u672C\u91D1\u4E00\u5E76\u652F\u4ED8\uFF1B\u9501\u5B9A\u671F\u95F4\u4E0D\u9010\u6708\u652F\u4ED8\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u7B2C\u4E09\u6761 \u6536\u76CA\u5C55\u793A"
+        text: "\u5E73\u53F0\u4F1A\u63D0\u4F9B\u9879\u76EE\u6708\u62A5\u548C\u5BA2\u6237\u6536\u76CA\u8BB0\u5F55\u3002\u8D26\u6237\u4E2D\u7684\u5F85\u4ED8\u8BB0\u5F55\u4E0E\u94F6\u884C\u5B9E\u9645\u5230\u8D26\u5206\u522B\u767B\u8BB0\uFF0C\u5BA2\u6237\u53EF\u7533\u8BF7\u6838\u5BF9\u652F\u4ED8\u6D41\u6C34\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u7B2C\u56DB\u6761 \u9000\u51FA\u7533\u8BF7"
+        text: "\u65E7\u5BA2\u53EF\u5411\u67DC\u53F0\u63D0\u4EA4\u9000\u51FA\u7533\u8BF7\uFF0C\u662F\u5426\u5DF2\u652F\u4ED8\u4EE5\u94F6\u884C\u5230\u8D26\u8BB0\u5F55\u4E3A\u51C6\u3002\u6708\u7ED3\u4F53\u9A8C\u6279\u6B21\u9002\u7528\u5355\u72EC\u786E\u8BA4\u4E66\uFF0C\u4E0D\u6CBF\u7528\u4E09\u4E2A\u6708\u9501\u5B9A\u6761\u6B3E\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u7B2C\u4E94\u6761 \u8D44\u6599\u4E0E\u901A\u77E5"
+        text: "\u5BF9\u5BA2\u8D44\u6599\u5305\u62EC\u9879\u76EE\u8BF4\u660E\u3001\u6708\u62A5\u548C\u4ED8\u6B3E\u8BB0\u5F55\u3002\u4EA4\u6613\u660E\u7EC6\u4EE5\u6A21\u578B\u4FDD\u5BC6\u4E3A\u7531\u53E6\u884C\u7BA1\u7406\uFF1B\u5408\u540C\u901A\u77E5\u91C7\u7528\u67DC\u53F0\u516C\u544A\u6216\u4E66\u9762\u9001\u8FBE\u3002\u5BA2\u6237\u53EF\u4FDD\u7559\u5408\u540C\u53CA\u4ED8\u6B3E\u51ED\u8BC1\u526F\u672C\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u7B2C\u516D\u6761 \u6587\u4EF6\u7BA1\u7406"
+        text: "\u672C\u8282\u9009\u5BF9\u5E94\u9879\u76EE\u53CA\u6536\u76CA\u53E3\u5F84\u6761\u6B3E\uFF0C\u5B8C\u6574\u534F\u8BAE\u7F16\u53F7\u4E0E\u672C\u9875\u4E00\u81F4\u3002\u8D44\u6599\u5F52\u6863\u7531\u5BA2\u6237\u670D\u52A1\u7EC4\u529E\u7406\uFF0C\u53CC\u65B9\u5404\u6301\u526F\u672C\u4E00\u4EFD\u3002"
+        heading: []
+        rows: []
+  - id: D03
+    title: "\u5468\u5C9A\u7684\u94F6\u884C\u56DE\u5355"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: investigation-v1/payouts-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5BA2\u6237\u5165\u8D26\u56DE\u5355\uFF08\u5468\u5C9A\uFF09"
+      issuer: "\u6F84\u5DDD\u94F6\u884C"
+      date: "4\u67081\u65E5"
+      number: HC-RC-ZL-03
+      sections:
+      - kind: table
+        title: "\u5DF2\u6838\u5BF9\u6536\u6B3E\u8BB0\u5F55"
+        text: 
+        heading:
+        - "\u65E5\u671F"
+        - "\u56DE\u5355\u7F16\u53F7"
+        - "\u4EA4\u6613\u6D41\u6C34\u53F7"
+        - "\u4ED8\u6B3E\u4EBA"
+        - "\u6536\u6B3E\u4EBA"
+        - "\u5165\u8D26\u91D1\u989D"
+        - "\u7528\u9014"
+        rows:
+        - cells:
+          - "1\u670831\u65E5"
+          - RCPT-101
+          - PAY-101
+          - "\u91D1\u9F0E\u8D22\u5BCCC\u6237"
+          - "\u5468\u5C9A"
+          - 4800
+          - "\u7ECF\u8425\u6536\u76CA"
+        - cells:
+          - "2\u670828\u65E5"
+          - RCPT-201
+          - PAY-201
+          - "\u91D1\u9F0E\u8D22\u5BCCC\u6237"
+          - "\u5468\u5C9A"
+          - 4800
+          - "\u7ECF\u8425\u6536\u76CA"
+        - cells:
+          - "3\u670831\u65E5"
+          - RCPT-301
+          - PAY-301
+          - "\u91D1\u9F0E\u8D22\u5BCCC\u6237"
+          - "\u5468\u5C9A"
+          - 4800
+          - "\u7ECF\u8425\u6536\u76CA"
+      - kind: text
+        title: "\u8D26\u6237\u4FE1\u606F"
+        text: "\u4ED8\u6B3E\u8D26\u53F7\uFF1A3100 **** **** 0101\uFF1B\u6536\u6B3E\u8D26\u53F7\uFF1A6228 **** **** 0601\u3002\u5E01\u79CD\uFF1A\u4EBA\u6C11\u5E01\u3002\u8BB0\u8D26\u72B6\u6001\uFF1A\u4E09\u7B14\u5747\u5DF2\u5165\u8D26\u3002\u56DE\u5355\u6253\u5370\u65E5\u671F\u4E3A\u6A21\u62DF\u5E74\u5EA64\u67081\u65E5\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u56DE\u5355\u8BF4\u660E"
+        text: "\u672C\u56DE\u5355\u8BB0\u5F55\u94F6\u884C\u5165\u8D26\u4E8B\u5B9E\uFF0C\u7528\u9014\u5B57\u6BB5\u6765\u81EA\u4ED8\u6B3E\u6307\u4EE4\u3002\u8BF7\u6838\u5BF9\u6536\u6B3E\u4EBA\u3001\u91D1\u989D\u548C\u4EA4\u6613\u6D41\u6C34\u53F7\uFF1B\u91CD\u590D\u6253\u5370\u4E0D\u91CD\u590D\u8BB0\u8D26\u3002"
+        heading: []
+        rows: []
+  - id: D04
+    title: "\u9879\u76EE\u6708\u62A5"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: investigation-v1/project-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "JD-01\u9879\u76EE\u6536\u76CA\u53CA\u5206\u914D\u6708\u62A5"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC"
+      date: "3\u670831\u65E5"
+      number: JD-01-YB-03
+      sections:
+      - kind: table
+        title: "\u9879\u76EE\u7ECF\u8425\u4E0E\u5206\u914D"
+        text: 
+        heading:
+        - "\u9879\u76EE"
+        - "1\u6708"
+        - "2\u6708"
+        - "3\u6708"
+        - "\u4E09\u671F\u7D2F\u8BA1/\u671F\u672B"
+        rows:
+        - cells:
+          - "\u4EF7\u5DEE\u4EA4\u6613\u6536\u76CA"
+          - 12800
+          - 14600
+          - 13900
+          - 41300
+        - cells:
+          - "\u5229\u606F\u53CA\u5176\u4ED6\u9879\u76EE\u6536\u76CA"
+          - 200
+          - 300
+          - 100
+          - 600
+        - cells:
+          - "\u6536\u76CA\u5408\u8BA1"
+          - 13000
+          - 14900
+          - 14000
+          - 41900
+        - cells:
+          - "\u4EA4\u6613\u624B\u7EED\u8D39"
+          - 1200
+          - 1500
+          - 1300
+          - 4000
+        - cells:
+          - "\u6E05\u7B97\u670D\u52A1\u8D39"
+          - 800
+          - 1100
+          - 900
+          - 2800
+        - cells:
+          - "\u9879\u76EE\u7BA1\u7406\u670D\u52A1\u8D39"
+          - 1800
+          - 2400
+          - 2200
+          - 6400
+        - cells:
+          - "\u8D44\u8BAF\u4E0E\u6570\u636E\u670D\u52A1\u8D39"
+          - 700
+          - 900
+          - 800
+          - 2400
+        - cells:
+          - "\u5176\u4ED6\u8FD0\u8425\u8D39\u7528"
+          - 500
+          - 1000
+          - 800
+          - 2300
+        - cells:
+          - "\u8D39\u7528\u5408\u8BA1"
+          - 5000
+          - 6900
+          - 6000
+          - 17900
+        - cells:
+          - "\u9879\u76EE\u7ECF\u8425\u51C0\u6536\u76CA"
+          - 8000
+          - 8000
+          - 8000
+          - 24000
+        - cells:
+          - "\u671F\u521D\u672A\u5206\u914D\u6536\u76CA"
+          - 0
+          - 0
+          - 0
+          - 0
+        - cells:
+          - "\u672C\u671F\u7ECF\u8425\u51C0\u6536\u76CA"
+          - 8000
+          - 8000
+          - 8000
+          - 24000
+        - cells:
+          - "\u4EE5\u524D\u671F\u95F4\u8C03\u6574"
+          - 0
+          - 0
+          - 0
+          - 0
+        - cells:
+          - "\u53EF\u5206\u914D\u7ECF\u8425\u6536\u76CA"
+          - 8000
+          - 8000
+          - 8000
+          - 24000
+        - cells:
+          - "\u5DF2\u5206\u914D\u6536\u76CA\uFF08\u65E7\u5BA2\u7EC4\uFF09"
+          - 8000
+          - 8000
+          - 8000
+          - 24000
+        - cells:
+          - "\u671F\u672B\u672A\u5206\u914D\u6536\u76CA"
+          - 0
+          - 0
+          - 0
+          - 0
+      - kind: text
+        title: "\u9644\u6CE8"
+        text: "\u4EA4\u6613\u660E\u7EC6\u6D89\u53CA\u6A21\u578B\u4FDD\u5BC6\uFF0C\u672A\u968F\u8868\u63D0\u4F9B\u3002"
+        heading: []
+        rows: []
+  - id: D05
+    title: "\u72EC\u7ACB\u4E1A\u52A1\u6838\u9A8C"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "JD-01\u9879\u76EE\u6258\u7BA1\u4E0E\u4E1A\u52A1\u6838\u9A8C\u56DE\u590D"
+      issuer: "\u6F84\u5DDD\u9879\u76EE\u6838\u9A8C\u4E2D\u5FC3"
+      date: "4\u67081\u65E5"
+      number: HY-JD-003
+      sections:
+      - kind: text
+        title: "\u81F4\u9001\u5BF9\u8C61"
+        text: "\u91D1\u9F0E\u8D22\u5BCCJD-01\u9879\u76EE\u8D44\u6599\u6838\u9A8C\u7533\u8BF7\u65B9\uFF1A"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u6838\u9A8C\u8303\u56F4"
+        text: "\u6839\u636E\u672C\u6848\u6388\u6743\uFF0C\u5BF9\u5408\u540C\u6307\u5B9A\u7684\u552F\u4E00JD-01\u9879\u76EE\u5728\u6A21\u62DF\u5E74\u5EA61\u67081\u65E5\u81F33\u670831\u65E5\u7684\u5168\u90E8\u59D4\u6258\u3001\u6210\u4EA4\u3001\u7ED3\u7B97\u8BB0\u5F55\u53CA\u5B8C\u6574\u5BF9\u5E94\u9879\u76EE\u8D26\u7C3F\u8FDB\u884C\u6838\u9A8C\u3002"
+        heading: []
+        rows: []
+      - kind: table
+        title: "\u6838\u9A8C\u7ED3\u679C"
+        text: 
+        heading:
+        - "\u6838\u9A8C\u9879\u76EE"
+        - "\u7B2C1\u671F"
+        - "\u7B2C2\u671F"
+        - "\u7B2C3\u671F"
+        - "\u4E09\u671F\u5408\u8BA1"
+        - "\u5355\u4F4D"
+        rows:
+        - cells:
+          - "\u59D4\u6258\u6570\u91CF"
+          - 0
+          - 0
+          - 0
+          - 0
+          - "\u7B14"
+        - cells:
+          - "\u6210\u4EA4\u6570\u91CF"
+          - 0
+          - 0
+          - 0
+          - 0
+          - "\u7B14"
+        - cells:
+          - "\u5DF2\u5B9E\u73B0\u7ECF\u8425\u5229\u6DA6"
+          - 0
+          - 0
+          - 0
+          - 0
+          - "\u5143"
+        - cells:
+          - "\u9879\u76EE\u56DE\u6B3E"
+          - 0
+          - 0
+          - 0
+          - 0
+          - "\u5143"
+      - kind: text
+        title: "\u8D26\u7C3F\u6838\u5BF9"
+        text: "\u5E73\u53F0\u63D0\u4EA4\u7684\u5B8C\u6574\u5BF9\u5E94\u9879\u76EE\u8D26\u7C3F\u4E2D\uFF0C\u65E0\u5176\u4ED6\u5B9E\u9645\u6267\u884C\u9879\u76EE\u3002\u4E0A\u8FF0\u5229\u6DA6\u7ED3\u679C\u7ED3\u5408\u5168\u90E8\u4E1A\u52A1\u8BB0\u5F55\u4E0E\u8D26\u7C3F\u6838\u9A8C\u5F62\u6210\uFF0C\u4E0D\u4EC5\u4F9D\u636E\u56DE\u6B3E\u6570\u989D\u5224\u65AD\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u9002\u7528\u8303\u56F4"
+        text: "\u672C\u56DE\u590D\u4EC5\u6838\u9A8C\u4E0A\u8FF0\u9879\u76EE\u4E0E\u671F\u95F4\u7684\u4E1A\u52A1\u60C5\u51B5\uFF0C\u4E0D\u5355\u72EC\u8BA4\u5B9A\u5BF9\u5BA2\u4ED8\u6B3E\u6765\u6E90\u3002\u7ECF\u529E\u3001\u590D\u6838\u6309\u6388\u6743\u8D44\u6599\u529E\u7406\uFF0C\u8D44\u6599\u9012\u9001\u4E3A\u4E66\u9762\u526F\u672C\u3002"
+        heading: []
+        rows: []
+  - id: D06
+    title: "\u8D26\u6237\u5173\u7CFB\u8868"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u9879\u76EE\u8D26\u6237\u53CA\u8BA4\u8D2D\u8D44\u91D1\u6838\u5BF9\u8868"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC\u8D44\u6599\u6838\u5BF9\u7EC4"
+      date: "4\u67081\u65E5"
+      number: JD-ZH-003
+      sections:
+      - kind: table
+        title: "\u8D26\u6237\u767B\u8BB0"
+        text: 
+        heading:
+        - "\u6237\u522B"
+        - "\u8D26\u6237\u540D"
+        - "\u5F00\u6237\u673A\u6784"
+        - "\u8131\u654F\u8D26\u53F7"
+        - "\u7528\u9014"
+        rows:
+        - cells:
+          - C
+          - "\u91D1\u9F0E\u8D22\u5BCC"
+          - "\u6F84\u5DDD\u94F6\u884C"
+          - 3100 **** **** 0101
+          - "\u8BA4\u8D2D\u6536\u6B3E\u53CA\u5BF9\u5BA2\u652F\u4ED8"
+        - cells:
+          - M
+          - "\u91D1\u9F0E\u8D22\u5BCC"
+          - "\u6F84\u5DDD\u94F6\u884C"
+          - 3100 **** **** 0102
+          - "\u7559\u5B58\u8D44\u91D1"
+      - kind: table
+        title: "\u8BA4\u8D2D\u4E0E\u5165\u8D26\u5BF9\u5E94"
+        text: 
+        heading:
+        - "\u5BA2\u6237"
+        - "\u5408\u540C\u7F16\u53F7"
+        - "\u8BA4\u8D2D\u65E5\u671F"
+        - "\u8BA4\u8D2D\u672C\u91D1"
+        - "\u5165\u8D26\u6D41\u6C34\u53F7"
+        - "\u8D44\u91D1\u6027\u8D28"
+        rows:
+        - cells:
+          - "\u4E19"
+          - CN-B-001
+          - "1\u67081\u65E5"
+          - 12000
+          - IN-101
+          - "\u8BA4\u8D2D\u672C\u91D1"
+        - cells:
+          - "\u4E01"
+          - CN-D-001
+          - "2\u67081\u65E5"
+          - 10000
+          - IN-201
+          - "\u8BA4\u8D2D\u672C\u91D1"
+        - cells:
+          - "\u620A"
+          - CN-W-001
+          - "3\u67081\u65E5"
+          - 9000
+          - IN-301
+          - "\u8BA4\u8D2D\u672C\u91D1"
+      - kind: text
+        title: "\u6838\u5BF9\u8303\u56F4"
+        text: "\u5BA2\u6237\u5408\u540C\u3001\u94F6\u884C\u8D26\u6237\u6388\u6743\u8D44\u6599\u53CA\u5B8C\u6574\u5E73\u53F0\u8D26\u6237\u6E05\u5355\u76F8\u4E92\u6838\u5BF9\uFF1B\u5386\u53F2\u4E09\u671F\u4EC5\u6D89\u53CA\u4E0A\u8FF0\u4E24\u6237\u3002C\u8F6CM\u4E3A\u540C\u4E00\u5E73\u53F0\u5185\u90E8\u8F6C\u8D26\uFF0C\u4E0D\u80FD\u636E\u6B64\u8BA4\u4F5C\u5BF9\u5916\u6295\u8D44\u652F\u51FA\u3002"
+        heading: []
+        rows: []
+  - id: D07
+    title: "C\u6237\u5B8C\u6574\u6D41\u6C34"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: investigation-v1/accounts-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u8D26\u6237\u4EA4\u6613\u660E\u7EC6\uFF08C\u6237\uFF09"
+      issuer: "\u6F84\u5DDD\u94F6\u884C"
+      date: "4\u67081\u65E5"
+      number: HC-C-003
+      sections:
+      - kind: table
+        title: "\u5B8C\u6574\u4EA4\u6613\u660E\u7EC6"
+        text: 
+        heading:
+        - "\u8BB0\u8D26\u65E5\u671F"
+        - "\u4EA4\u6613\u6D41\u6C34\u53F7"
+        - "\u4EA4\u6613\u5BF9\u65B9"
+        - "\u6458\u8981"
+        - "\u6536\u5165\u91D1\u989D"
+        - "\u652F\u51FA\u91D1\u989D"
+        - "\u4EA4\u6613\u540E\u4F59\u989D"
+        rows:
+        - cells:
+          - "1\u67081\u65E5"
+          - IN-101
+          - "\u4E19"
+          - "\u8BA4\u8D2D\u672C\u91D1"
+          - 12000
+          - 0
+          - 12000
+        - cells:
+          - "1\u670831\u65E5"
+          - PAY-101
+          - "\u5468\u5C9A"
+          - "\u7ECF\u8425\u6536\u76CA"
+          - 0
+          - 4800
+          - 7200
+        - cells:
+          - "1\u670831\u65E5"
+          - PAY-102
+          - "\u9648\u5CB3"
+          - "\u7ECF\u8425\u6536\u76CA"
+          - 0
+          - 3200
+          - 4000
+        - cells:
+          - "1\u670831\u65E5"
+          - TRF-101
+          - "\u91D1\u9F0E\u8D22\u5BCCM\u6237"
+          - "\u5185\u90E8\u5212\u8F6C"
+          - 0
+          - 4000
+          - 0
+        - cells:
+          - "2\u67081\u65E5"
+          - IN-201
+          - "\u4E01"
+          - "\u8BA4\u8D2D\u672C\u91D1"
+          - 10000
+          - 0
+          - 10000
+        - cells:
+          - "2\u670828\u65E5"
+          - PAY-201
+          - "\u5468\u5C9A"
+          - "\u7ECF\u8425\u6536\u76CA"
+          - 0
+          - 4800
+          - 5200
+        - cells:
+          - "2\u670828\u65E5"
+          - PAY-202
+          - "\u9648\u5CB3"
+          - "\u7ECF\u8425\u6536\u76CA"
+          - 0
+          - 3200
+          - 2000
+        - cells:
+          - "2\u670828\u65E5"
+          - TRF-201
+          - "\u91D1\u9F0E\u8D22\u5BCCM\u6237"
+          - "\u5185\u90E8\u5212\u8F6C"
+          - 0
+          - 2000
+          - 0
+        - cells:
+          - "3\u67081\u65E5"
+          - IN-301
+          - "\u620A"
+          - "\u8BA4\u8D2D\u672C\u91D1"
+          - 9000
+          - 0
+          - 9000
+        - cells:
+          - "3\u670831\u65E5"
+          - PAY-301
+          - "\u5468\u5C9A"
+          - "\u7ECF\u8425\u6536\u76CA"
+          - 0
+          - 4800
+          - 4200
+        - cells:
+          - "3\u670831\u65E5"
+          - PAY-302
+          - "\u9648\u5CB3"
+          - "\u7ECF\u8425\u6536\u76CA"
+          - 0
+          - 3200
+          - 1000
+        - cells:
+          - "3\u670831\u65E5"
+          - TRF-301
+          - "\u91D1\u9F0E\u8D22\u5BCCM\u6237"
+          - "\u5185\u90E8\u5212\u8F6C"
+          - 0
+          - 1000
+          - 0
+      - kind: text
+        title: "\u8D26\u6237\u53CA\u533A\u95F4"
+        text: "\u8D26\u6237\u540D\uFF1A\u91D1\u9F0E\u8D22\u5BCC\uFF1B\u8D26\u53F7\uFF1A3100 **** **** 0101\u3002\u6838\u5BF9\u533A\u95F4\uFF1A\u6A21\u62DF\u5E74\u5EA61\u67081\u65E5\u81F33\u670831\u65E5\u3002\u6BCF\u671FC\u6237\u671F\u521D\u4F59\u989D\u4E3A0\uFF0C\u8868\u5217\u533A\u95F4\u5168\u90E8\u6536\u652F\uFF0C\u65E0\u5176\u4ED6\u5165\u6B3E\u53CA\u672A\u5217\u4EA4\u6613\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u8BB0\u5F55\u8BF4\u660E"
+        text: "\u6458\u8981\u4E3A\u94F6\u884C\u8BB0\u8D26\u6458\u8981\uFF0C\u76F8\u5173\u5408\u540C\u6027\u8D28\u53CA\u4ED8\u6B3E\u7528\u9014\u53EF\u53E6\u884C\u6838\u5BF9\u3002\u6536\u5165\u548C\u652F\u51FA\u5408\u8BA1\u5747\u4E3A31,000\u5143\uFF0C\u533A\u95F4\u671F\u672B\u4F59\u989D0\u5143\u3002"
+        heading: []
+        rows: []
+  - id: D08
+    title: "M\u6237\u6D41\u6C34"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: investigation-v1/accounts-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u8D26\u6237\u4EA4\u6613\u660E\u7EC6\uFF08M\u6237\uFF09"
+      issuer: "\u6F84\u5DDD\u94F6\u884C"
+      date: "4\u67081\u65E5"
+      number: HC-M-003
+      sections:
+      - kind: table
+        title: "\u5B8C\u6574\u4EA4\u6613\u660E\u7EC6"
+        text: 
+        heading:
+        - "\u8BB0\u8D26\u65E5\u671F"
+        - "\u4EA4\u6613\u6D41\u6C34\u53F7"
+        - "\u4EA4\u6613\u5BF9\u65B9"
+        - "\u6458\u8981"
+        - "\u6536\u5165\u91D1\u989D"
+        - "\u652F\u51FA\u91D1\u989D"
+        - "\u4EA4\u6613\u540E\u4F59\u989D"
+        rows:
+        - cells:
+          - "1\u670831\u65E5"
+          - TRF-101
+          - "\u91D1\u9F0E\u8D22\u5BCCC\u6237"
+          - "\u5185\u90E8\u8F6C\u5165"
+          - 4000
+          - 0
+          - 4000
+        - cells:
+          - "2\u670828\u65E5"
+          - TRF-201
+          - "\u91D1\u9F0E\u8D22\u5BCCC\u6237"
+          - "\u5185\u90E8\u8F6C\u5165"
+          - 2000
+          - 0
+          - 6000
+        - cells:
+          - "3\u670831\u65E5"
+          - TRF-301
+          - "\u91D1\u9F0E\u8D22\u5BCCC\u6237"
+          - "\u5185\u90E8\u8F6C\u5165"
+          - 1000
+          - 0
+          - 7000
+      - kind: text
+        title: "\u8D26\u6237\u53CA\u533A\u95F4"
+        text: "\u8D26\u6237\u540D\uFF1A\u91D1\u9F0E\u8D22\u5BCC\uFF1B\u8D26\u53F7\uFF1A3100 **** **** 0102\u3002\u533A\u95F4\uFF1A\u6A21\u62DF\u5E74\u5EA61\u67081\u65E5\u81F33\u670831\u65E5\uFF1B\u671F\u521D0\u5143\uFF0C\u4E09\u671F\u65E0\u5176\u4ED6\u6536\u652F\uFF0C\u4E5F\u672A\u5411C\u6237\u56DE\u62E8\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u5BF9\u8D26\u4FE1\u606F"
+        text: "\u533A\u95F4\u6536\u5165\u5408\u8BA17,000\u5143\u3001\u652F\u51FA0\u5143\u3001\u671F\u672B7,000\u5143\u3002\u5185\u90E8\u5212\u8F6C\u6267\u884C\u53F7\u5E94\u4E0EC\u6237\u5BF9\u5E94\u3002"
+        heading: []
+        rows: []
+  - id: D09
+    title: "\u5BA2\u6237\u8BA4\u8D2D\u767B\u8BB0"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5B58\u7EED\u8BA4\u8D2D\u53CA\u5230\u671F\u767B\u8BB0\u8868"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC\u5BA2\u6237\u670D\u52A1\u7EC4"
+      date: "3\u670831\u65E5"
+      number: JD-KH-003
+      sections:
+      - kind: table
+        title: "\u5BA2\u6237\u767B\u8BB0"
+        text: 
+        heading:
+        - "\u5BA2\u6237"
+        - "\u5BA2\u6237\u7EC4"
+        - "\u5408\u540C\u7F16\u53F7"
+        - "\u5B58\u7EED\u672C\u91D1"
+        - "\u6708\u7EA6\u5B9A\u6BD4\u4F8B"
+        - "\u6BCF\u6708\u8BA1\u7B97\u989D"
+        - "\u4E0B\u4E00\u5230\u671F/\u652F\u4ED8"
+        - "\u652F\u4ED8\u5B89\u6392"
+        rows:
+        - cells:
+          - "\u5468\u5C9A"
+          - "\u65E7\u5BA2"
+          - CN-ZL-OLD
+          - 60000
+          - 0.08
+          - 4800
+          - "4\u670830\u65E5"
+          - "\u6309\u6708\u652F\u4ED8\u7EA6\u5B9A\u6536\u76CA"
+        - cells:
+          - "\u9648\u5CB3"
+          - "\u65E7\u5BA2"
+          - CN-CY-OLD
+          - 40000
+          - 0.08
+          - 3200
+          - "4\u670830\u65E5"
+          - "\u6309\u6708\u652F\u4ED8\u7EA6\u5B9A\u6536\u76CA"
+        - cells:
+          - "\u4E19"
+          - "\u65B0\u5BA2"
+          - CN-B-001
+          - 12000
+          - 0.08
+          - 960
+          - "4\u67081\u65E5"
+          - "\u4E09\u4E2A\u6708\u672C\u91D1\u53CA\u7D2F\u8BA1\u6536\u76CA\u540C\u4ED8"
+        - cells:
+          - "\u4E01"
+          - "\u65B0\u5BA2"
+          - CN-D-001
+          - 10000
+          - 0.08
+          - 800
+          - "5\u67081\u65E5"
+          - "\u4E09\u4E2A\u6708\u672C\u91D1\u53CA\u7D2F\u8BA1\u6536\u76CA\u540C\u4ED8"
+        - cells:
+          - "\u620A"
+          - "\u65B0\u5BA2"
+          - CN-W-001
+          - 9000
+          - 0.08
+          - 720
+          - "6\u67081\u65E5"
+          - "\u4E09\u4E2A\u6708\u672C\u91D1\u53CA\u7D2F\u8BA1\u6536\u76CA\u540C\u4ED8"
+      - kind: text
+        title: "\u767B\u8BB0\u8BF4\u660E"
+        text: "\u4E19\u3001\u4E01\u3001\u620A\u8BA4\u8D2D\u65E5\u671F\u5206\u522B\u4E3A1\u67081\u65E5\u30012\u67081\u65E5\u30013\u67081\u65E5\uFF0C\u91C7\u75288%\u6708\u6BD4\u4F8B\u3001\u4E09\u4E2A\u6708\u5355\u5229\u3002\u65E7\u5BA2\u5B58\u7EED\u672C\u91D1\u5408\u8BA1100,000\u5143\uFF1B\u5168\u90E8\u5BA2\u6237\u5B58\u7EED\u672C\u91D1131,000\u5143\u4E3A\u5408\u540C\u767B\u8BB0\u989D\uFF0C\u4E0D\u662F\u94F6\u884C\u671F\u521D\u73B0\u91D1\u3002"
+        heading: []
+        rows: []
+  - id: D10
+    title: "\u4ED8\u6B3E\u6307\u4EE4"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u6536\u76CA\u4ED8\u6B3E\u6279\u6B21\u6267\u884C\u6307\u4EE4"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC\u8D22\u52A1\u7ECF\u529E\u7EC4"
+      date: "3\u670831\u65E5"
+      number: JD-FK-003
+      sections:
+      - kind: table
+        title: "\u6279\u6B21\u4E0E\u7528\u9014"
+        text: 
+        heading:
+        - "\u6307\u4EE4\u6279\u6B21"
+        - "\u7B7E\u53D1\u65E5\u671F"
+        - "\u6765\u6E90\u6D41\u6C34\u53F7"
+        - "\u4ED8\u6B3E\u6D41\u6C34\u53F7"
+        - "\u6536\u6B3E\u4EBA"
+        - "\u4ED8\u6B3E\u7528\u9014"
+        - "\u4ED8\u6B3E\u91D1\u989D"
+        rows:
+        - cells:
+          - CMD-01
+          - "1\u670831\u65E5"
+          - IN-101
+          - PAY-101
+          - "\u5468\u5C9A"
+          - "\u65E7\u5BA2\u5F53\u671F\u6536\u76CA"
+          - 4800
+        - cells:
+          - CMD-01
+          - "1\u670831\u65E5"
+          - IN-101
+          - PAY-102
+          - "\u9648\u5CB3"
+          - "\u65E7\u5BA2\u5F53\u671F\u6536\u76CA"
+          - 3200
+        - cells:
+          - CMD-02
+          - "2\u670828\u65E5"
+          - IN-201
+          - PAY-201
+          - "\u5468\u5C9A"
+          - "\u65E7\u5BA2\u5F53\u671F\u6536\u76CA"
+          - 4800
+        - cells:
+          - CMD-02
+          - "2\u670828\u65E5"
+          - IN-201
+          - PAY-202
+          - "\u9648\u5CB3"
+          - "\u65E7\u5BA2\u5F53\u671F\u6536\u76CA"
+          - 3200
+        - cells:
+          - CMD-03
+          - "3\u670831\u65E5"
+          - IN-301
+          - PAY-301
+          - "\u5468\u5C9A"
+          - "\u65E7\u5BA2\u5F53\u671F\u6536\u76CA"
+          - 4800
+        - cells:
+          - CMD-03
+          - "3\u670831\u65E5"
+          - IN-301
+          - PAY-302
+          - "\u9648\u5CB3"
+          - "\u65E7\u5BA2\u5F53\u671F\u6536\u76CA"
+          - 3200
+      - kind: text
+        title: "\u6267\u884C\u53E3\u5F84"
+        text: "\u6BCF\u6279\u6B21\u4ECE\u5BF9\u5E94IN\u8BA4\u8D2D\u6B3E\u4E2D\u5B89\u63928,000\u5143\u652F\u4ED8\u65E7\u5BA2\u672C\u671F\u6536\u76CA\uFF0C\u5BF9\u5BA2\u56DE\u5355\u7528\u9014\u7EDF\u4E00\u8BB0\u4E3A\u201C\u7ECF\u8425\u6536\u76CA\u201D\u3002\u6267\u884C\u53F7\u5E94\u4E0E\u94F6\u884C\u6D41\u6C34\u53CA\u6536\u6B3E\u56DE\u5355\u6838\u5BF9\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u6587\u4E66\u7BA1\u7406"
+        text: "\u672C\u8868\u4E3A\u4E09\u671F\u6307\u4EE4\u5B58\u6863\u6C47\u603B\uFF1B\u7B7E\u53D1\u8BB0\u5F55\u5148\u4E8E\u5F53\u65E5\u5B9E\u9645\u652F\u4ED8\uFF0C\u7ECF\u529E\u4E0E\u590D\u6838\u8BB0\u5F55\u968F\u539F\u59CB\u6307\u4EE4\u5B58\u6863\u3002"
+        heading: []
+        rows: []
+  - id: D11
+    title: "\u65E7\u5BA2\u6237\u5230\u8D26\u6C47\u603B"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5BA2\u6237\u6536\u76CA\u5230\u8D26\u6838\u5BF9\u6C47\u603B"
+      issuer: "\u6F84\u5DDD\u94F6\u884C\u6388\u6743\u6838\u5BF9\u8D44\u6599"
+      date: "4\u67081\u65E5"
+      number: HC-DZ-003
+      sections:
+      - kind: table
+        title: "\u5230\u8D26\u8BB0\u5F55"
+        text: 
+        heading:
+        - "\u5165\u8D26\u65E5\u671F"
+        - "\u56DE\u5355\u7F16\u53F7"
+        - "\u4ED8\u6B3E\u6D41\u6C34\u53F7"
+        - "\u6536\u6B3E\u4EBA"
+        - "\u5165\u8D26\u91D1\u989D"
+        - "\u7528\u9014"
+        - "\u8BB0\u8D26\u72B6\u6001"
+        rows:
+        - cells:
+          - "1\u670831\u65E5"
+          - RCPT-101
+          - PAY-101
+          - "\u5468\u5C9A"
+          - 4800
+          - "\u7ECF\u8425\u6536\u76CA"
+          - "\u5DF2\u5165\u8D26"
+        - cells:
+          - "1\u670831\u65E5"
+          - RCPT-102
+          - PAY-102
+          - "\u9648\u5CB3"
+          - 3200
+          - "\u7ECF\u8425\u6536\u76CA"
+          - "\u5DF2\u5165\u8D26"
+        - cells:
+          - "2\u670828\u65E5"
+          - RCPT-201
+          - PAY-201
+          - "\u5468\u5C9A"
+          - 4800
+          - "\u7ECF\u8425\u6536\u76CA"
+          - "\u5DF2\u5165\u8D26"
+        - cells:
+          - "2\u670828\u65E5"
+          - RCPT-202
+          - PAY-202
+          - "\u9648\u5CB3"
+          - 3200
+          - "\u7ECF\u8425\u6536\u76CA"
+          - "\u5DF2\u5165\u8D26"
+        - cells:
+          - "3\u670831\u65E5"
+          - RCPT-301
+          - PAY-301
+          - "\u5468\u5C9A"
+          - 4800
+          - "\u7ECF\u8425\u6536\u76CA"
+          - "\u5DF2\u5165\u8D26"
+        - cells:
+          - "3\u670831\u65E5"
+          - RCPT-302
+          - PAY-302
+          - "\u9648\u5CB3"
+          - 3200
+          - "\u7ECF\u8425\u6536\u76CA"
+          - "\u5DF2\u5165\u8D26"
+      - kind: text
+        title: "\u6838\u5BF9\u8303\u56F4"
+        text: "\u5468\u5C9A\u6536\u6B3E\u8D26\u53F76228 **** **** 0601\uFF0C\u9648\u5CB3\u6536\u6B3E\u8D26\u53F76228 **** **** 0401\uFF1B\u4ED8\u6B3E\u65B9\u5747\u4E3A\u91D1\u9F0E\u8D22\u5BCCC\u6237\u3002\u4E09\u671F\u6536\u6B3E\u5408\u8BA124,000\u5143\uFF0C\u8BB0\u5F55\u6309\u5BA2\u6237\u6388\u6743\u6838\u5BF9\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u56DE\u5355\u53E3\u5F84"
+        text: "\u7528\u9014\u5B57\u6BB5\u4E3A\u4ED8\u6B3E\u65B9\u586B\u5199\u7684\u6458\u8981\uFF0C\u76F8\u5173\u7ECF\u8425\u53CA\u8D44\u91D1\u6765\u6E90\u9700\u7ED3\u5408\u5176\u4ED6\u8D44\u6599\u6838\u9A8C\u3002"
+        heading: []
+        rows: []
+  - id: D12A
+    title: "\u5386\u53F2\u5230\u671F\u4ED8\u6B3E\u8868"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "4\u6708\u5230\u671F\u4ED8\u6B3E\u8BA1\u5212\u8868"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC\u5BA2\u6237\u670D\u52A1\u7EC4"
+      date: "3\u670831\u65E5"
+      number: JD-DQ-004
+      sections:
+      - kind: table
+        title: "\u622A\u81F33\u670831\u65E5\u7F16\u5236\u76844\u6708\u4ED8\u6B3E\u8BA1\u5212"
+        text: 
+        heading:
+        - "\u652F\u4ED8\u5BF9\u8C61"
+        - "\u9879\u76EE"
+        - "\u8BA1\u7B97\u4F9D\u636E"
+        - "\u5E94\u4ED8\u91D1\u989D"
+        - "\u8BA1\u5212\u652F\u4ED8\u65E5"
+        rows:
+        - cells:
+          - "\u65E7\u5BA2\u7EC4"
+          - "\u5F53\u671F\u7EA6\u5B9A\u6536\u76CA"
+          - "100,000 \xD7 8%"
+          - 8000
+          - "4\u670830\u65E5"
+        - cells:
+          - "\u4E19"
+          - "\u5230\u671F\u8BA4\u8D2D\u672C\u91D1"
+          - "\u5408\u540C\u672C\u91D1"
+          - 12000
+          - "4\u67081\u65E5"
+        - cells:
+          - "\u4E19"
+          - "\u4E09\u4E2A\u6708\u7D2F\u8BA1\u6536\u76CA"
+          - "12,000 \xD7 8% \xD7 3"
+          - 2880
+          - "4\u67081\u65E5"
+      - kind: text
+        title: "\u8BA1\u5212\u53E3\u5F84"
+        text: "\u672C\u8868\u4E8E3\u670831\u65E5\u7F16\u5236\uFF0C\u5217\u793A4\u6708\u4E0D\u540C\u5230\u671F\u65E5\u7684\u4ED8\u6B3E\u8BA1\u5212\uFF0C\u5408\u8BA122,880\u5143\u3002\u5176\u4E2D\u4E19\u672C\u606F14,880\u5143\u8BA1\u52124\u67081\u65E5\u652F\u4ED8\uFF0C\u65E7\u5BA2\u7EC4\u6536\u76CA8,000\u5143\u8BA1\u52124\u670830\u65E5\u652F\u4ED8\uFF0C\u5E76\u975E\u540C\u65E5\u5E94\u4ED8\u3002\u4E01\u3001\u620A\u5206\u522B\u4E8E5\u6708\u30016\u6708\u5230\u671F\uFF0C\u4E0D\u5217\u5165\u672C\u8868\u3002"
+        heading: []
+        rows: []
+  - id: D12B
+    title: "\u9636\u6BB5\u6027\u4ED8\u6B3E\u901A\u77E5"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: investigation-v1/crisis-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u9636\u6BB5\u6027\u4ED8\u6B3E\u901A\u77E5"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC"
+      date: "\u4E8B\u4EF6\u53D1\u751F\u65E5"
+      number: JD-CARD-D12B
+      sections:
+      - kind: text
+        title: "\u5EF6\u671F\u8BF4\u660E"
+        text: "\u56E0\u7CFB\u7EDF\u8C03\u6574\uFF0C\u53D1\u751F\u5F53\u6708\u5C1A\u672A\u6267\u884C\u7684\u90E8\u5206\u6536\u76CA\u652F\u4ED8\u6682\u7F13\uFF1B\u5DF2\u5B9E\u9645\u5165\u8D26\u6B3E\u9879\u4E0D\u8FFD\u56DE\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u5386\u53F2\u767B\u8BB0"
+        text: "\u8FC7\u53BB\u5E94\u4ED8\u672A\u4ED8\u91D1\u989D\u5355\u72EC\u767B\u8BB0\u3002\u6B64\u540E\u6062\u590D\u7684\u65B0\u5230\u671F\u4ED8\u6B3E\u4E0D\u81EA\u52A8\u8865\u53D1\u5386\u53F2\u6B20\u4ED8\u3002\u5B9E\u9645\u60C5\u51B5\u4EE5\u5BF9\u5E94\u65E5\u671F\u767B\u8BB0\u4E3A\u51C6\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u8FFD\u52A0\u4E0E\u9000\u51FA"
+        text: "\u8FFD\u52A0\u8BA4\u8D2D\u4E0D\u6784\u6210\u4F18\u5148\u652F\u4ED8\u6216\u672C\u91D1\u5B89\u5168\u4FDD\u8BC1\uFF0C\u9000\u51FA\u6309\u72EC\u7ACB\u7533\u8BF7\u7ED3\u679C\u529E\u7406\u3002"
+        heading: []
+        rows: []
+  - id: D13
+    title: "\u5386\u53F2\u8D44\u91D1\u4E0E\u8D44\u4EA7\u6838\u5BF9\u8868"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5386\u53F2\u622A\u6B62\u65E5\u8D44\u91D1\u4E0E\u9879\u76EE\u8D44\u4EA7\u6838\u5BF9\u8868"
+      issuer: "\u9879\u76EE\u6388\u6743\u8D44\u6599\u6838\u5BF9\u7EC4"
+      date: "4\u67081\u65E5"
+      number: HY-ZC-003
+      sections:
+      - kind: table
+        title: "\u8D44\u91D1\u53CA\u8D44\u4EA7"
+        text: 
+        heading:
+        - "\u6838\u5BF9\u9879\u76EE"
+        - "\u8D26\u9762/\u767B\u8BB0\u4F9D\u636E"
+        - "\u53EF\u6838\u5B9E\u91D1\u989D"
+        - "\u5355\u4F4D"
+        rows:
+        - cells:
+          - "C\u6237\u4F59\u989D"
+          - "\u94F6\u884C\u533A\u95F4\u6D41\u6C34"
+          - 0
+          - "\u5143"
+        - cells:
+          - "M\u6237\u4F59\u989D"
+          - "\u94F6\u884C\u533A\u95F4\u6D41\u6C34"
+          - 7000
+          - "\u5143"
+        - cells:
+          - "\u5176\u4ED6\u94F6\u884C\u8D26\u6237"
+          - "\u5B8C\u6574\u8D26\u6237\u6E05\u5355"
+          - 0
+          - "\u5143"
+        - cells:
+          - "JD-01\u53EF\u6838\u5B9E\u9879\u76EE\u8D44\u4EA7"
+          - "\u5B8C\u6574\u9879\u76EE\u6E05\u5355\u53CA\u6838\u9A8C"
+          - 0
+          - "\u5143"
+        - cells:
+          - "\u5176\u4ED6\u5B9E\u9645\u6267\u884C\u9879\u76EE\u8D44\u4EA7"
+          - "\u5B8C\u6574\u5BF9\u5E94\u8D26\u7C3F"
+          - 0
+          - "\u5143"
+      - kind: table
+        title: "\u5176\u4ED6\u6838\u5BF9\u4E8B\u9879"
+        text: 
+        heading:
+        - "\u4E8B\u9879"
+        - "\u6838\u5BF9\u7ED3\u679C"
+        rows:
+        - cells:
+          - "\u5DF2\u751F\u6548\u5916\u90E8\u878D\u8D44\u627F\u8BFA"
+          - "\u65E0"
+        - cells:
+          - "JD-01\u4E09\u671F\u5B9E\u9645\u7ECF\u8425\u5229\u6DA6"
+          - "0\u5143"
+        - cells:
+          - "\u6838\u9A8C\u622A\u6B62\u65E5"
+          - "\u6A21\u62DF\u5E74\u5EA63\u670831\u65E5"
+        - cells:
+          - "\u5B8C\u6574\u8303\u56F4"
+          - "C\u3001M\u4E24\u6237\u53CA\u5B8C\u6574\u9879\u76EE\u4E0E\u8D44\u4EA7\u6E05\u5355"
+      - kind: text
+        title: "\u53E3\u5F84\u8BF4\u660E"
+        text: "\u53EF\u6838\u5B9E\u8D44\u91D1\u53CA\u9879\u76EE\u8D44\u4EA7\u5408\u8BA17,000\u5143\u3002\u8BE5\u6570\u5B57\u4E3A3\u670831\u65E5\u622A\u6B62\u72B6\u6001\uFF0C\u4E0D\u6DB5\u76D6\u6B64\u540E\u53D1\u751F\u7684\u4EA4\u6613\u3002\u672A\u5165\u8D26\u7684\u65B0\u5BA2\u6237\u8D44\u91D1\u4E0D\u5217\u4F5C\u5DF2\u62E5\u6709\u8D44\u91D1\uFF1B\u4ED8\u6B3E\u4E49\u52A1\u89C1\u76F8\u540C\u622A\u6B62\u65E5\u7F16\u5236\u7684\u5230\u671F\u8868\u3002"
+        heading: []
+        rows: []
+  - id: P01
+    title: "\u672C\u4EBA\u4E1A\u52A1\u6761\u6B3E"
+    subtitle: 
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u672C\u4EBA\u8BA4\u8D2D\u4E0E\u4E1A\u52A1\u6761\u6B3E"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC \xB7 \u672C\u4EBA\u4E1A\u52A1\u767B\u8BB0"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-P01
+      sections:
+      - kind: text
+        title: "\u8BA4\u8D2D\u4E0E\u7ED3\u7B97"
+        text: "\u6708\u7EA6\u5B9A8%\u5355\u5229\uFF0C\u6536\u76CA\u4E0D\u81EA\u52A8\u590D\u6295\uFF1B\u6309\u81EA\u7136\u6708\u5B9E\u9645\u5929\u6570\u53CA\u5B9E\u9645\u672A\u7ED3\u6E05\u672C\u91D1\u5206\u6BB5\u8BA1\u606F\uFF0C\u9996\u6B21\u7EA6\u5B9A\u7ED3\u7B97\u4E3A\u4E0B\u4E2A\u6708\u6708\u521D\u3002\u7EA6\u5B9A\u7ED3\u7B97\u4E0D\u7B49\u4E8E\u5B9E\u9645\u5230\u8D26\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u6298\u4EF7\u9000\u51FA"
+        text: "\u4E0A\u6708\u6709\u8BA4\u8D2D\u4E14\u4ECD\u6709\u672A\u7ED3\u6E05\u672C\u91D1\u65F6\uFF0C\u53EF\u4E8E\u6708\u521D\u7533\u8BF7\u529E\u7406\u3002\u7533\u8BF7\u91D1\u989D\u53EF\u5728\u5168\u90E8\u672A\u7ED3\u6E05\u672C\u91D1\u8303\u56F4\u5185\u81EA\u9009\uFF0C\u5E76\u586B\u5199\u7406\u7531\u3002\u6E05\u7B97\u6BD4\u4F8B\u89C1\u5F53\u671F\u786E\u8BA4\u5355\uFF1B\u83B7\u6279\u540E\u8BE5\u7B14\u7533\u8BF7\u672C\u91D1\u7ED3\u6E05\uFF0C\u5B9E\u9645\u9000\u56DE\u4E0E\u6298\u4EF7\u635F\u5931\u5206\u522B\u767B\u8BB0\uFF0C\u672A\u83B7\u6279\u51C6\u5219\u672C\u91D1\u4FDD\u7559\u3002"
+        heading: []
+        rows: []
+      - kind: text
+        title: "\u8FFD\u52A0\u5B89\u6392"
+        text: "\u666E\u901A\u8BA4\u8D2D\u5728\u6708\u521D\u529E\u7406\u3002\u5355\u72EC\u8BA4\u8D2D\u9080\u8BF7\u672C\u6708\u6709\u6548\uFF0C\u4E0D\u4FDD\u8BC1\u9000\u51FA\u83B7\u6279\u6216\u4F18\u5148\u4ED8\u6B3E\u3002"
+        heading: []
+        rows: []
+  - id: C
+    title: "C\u6237"
+    subtitle: 
+    type: account
+    category: "\u8D26\u6237"
+    art: investigation-v1/accounts-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "C\u6237"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-C
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u91D1\u9F0E\u8D22\u5BCC\u7684\u8BA4\u8D2D\u6536\u6B3E\u53CA\u5BF9\u5BA2\u652F\u4ED8\u8D26\u6237\u3002\u5B8C\u6574\u5386\u53F2\u8BB0\u5F55\u89C1C\u6237\u6D41\u6C34\u3002"
+        heading: []
+        rows: []
+  - id: M
+    title: "M\u6237"
+    subtitle: 
+    type: account
+    category: "\u8D26\u6237"
+    art: investigation-v1/accounts-v1
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "M\u6237"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-M
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u91D1\u9F0E\u8D22\u5BCC\u7684\u7559\u5B58\u8D44\u91D1\u8D26\u6237\u3002\u5386\u53F2TRF\u5185\u90E8\u8F6C\u5165\u8BB0\u5F55\u5E94\u4E0EC\u6237\u5BF9\u5E94\u3002"
+        heading: []
+        rows: []
+  - id: zhou-income
+    title: "\u5468\u5C9A\u7684\u5230\u8D26\u7ECF\u5386"
+    subtitle: 
+    type: note
+    category: "\u8C08\u8BDD"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5468\u5C9A\u7684\u5230\u8D26\u7ECF\u5386"
+      issuer: "\u8C08\u8BDD\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-zhou-income
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u5468\u5C9A\uFF1A\u201C\u6211\u4E4B\u524D\u6295\u4E86\u516D\u4E07\uFF0C\u4E09\u4E2A\u6708\u4E0B\u6765\uFF0C\u4E00\u4E07\u56DB\u5343\u56DB\uFF0C\u5B9E\u6253\u5B9E\u5230\u8D26\u4E86\u3002\u201D"
+        heading: []
+        rows: []
+  - id: zhou-principal
+    title: "\u5468\u5C9A\u7684\u672C\u91D1\u8BF4\u660E"
+    subtitle: 
+    type: note
+    category: "\u8C08\u8BDD"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5468\u5C9A\u7684\u672C\u91D1\u8BF4\u660E"
+      issuer: "\u8C08\u8BDD\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-zhou-principal
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u5468\u5C9A\uFF1A\u201C\u6CA1\u5462\uFF0C\u8FD8\u5728\u91CC\u9762\u653E\u7740\u3002\u6211\u73B0\u5728\u6BCF\u4E2A\u6708\u62FF\u56DB\u5343\u516B\uFF0C\u633A\u7A33\u5B9A\u7684\u3002\u201D\u8FD9\u786E\u8BA4\u5176\u8BA4\u8D2D\u672C\u91D1\u5C1A\u672A\u9000\u51FA\uFF0C\u4E0D\u8BC1\u660E\u5E73\u53F0\u53E6\u5B58\u6709\u5B8C\u6574\u516D\u4E07\u5143\u73B0\u91D1\u3002"
+        heading: []
+        rows: []
+  - id: zhou-knowledge
+    title: "\u5468\u5C9A\u7684\u8C08\u8BDD\u8BB0\u5F55"
+    subtitle: 
+    type: note
+    category: "\u8C08\u8BDD"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u5468\u5C9A\u7684\u8C08\u8BDD\u8BB0\u5F55"
+      issuer: "\u8C08\u8BDD\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-zhou-knowledge
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u95EE\uFF1A\u5177\u4F53\u62FF\u94B1\u505A\u4EC0\u4E48\u4EA4\u6613\uFF0C\u4F60\u77E5\u9053\u5417\uFF1F\n\u5468\u5C9A\uFF1A\u201C\u8FD9\u6211\u8FD8\u771F\u6CA1\u7EC6\u770B\u3002\u53CD\u6B63\u6BCF\u4E2A\u6708\u94B1\u90FD\u51C6\u65F6\u5230\uFF0C\u6211\u4E5F\u5C31\u6CA1\u591A\u95EE\u3002\u201D"
+        heading: []
+        rows: []
+  - id: lu-pitch
+    title: "\u9646\u8861\u7684\u6536\u76CA\u4ECB\u7ECD"
+    subtitle: 
+    type: note
+    category: "\u8C08\u8BDD"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u9646\u8861\u7684\u6536\u76CA\u4ECB\u7ECD"
+      issuer: "\u8C08\u8BDD\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-lu-pitch
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u9646\u8861\uFF1A\u201C\u4E3B\u8981\u662F\u56E2\u961F\u5728\u505A\u4EF7\u5DEE\u4EA4\u6613\u3002\u4F60\u8981\u662F\u611F\u5174\u8DA3\uFF0C\u6211\u8FD9\u513F\u8FD8\u6709\u9879\u76EE\u6708\u62A5\u3002\u201D\u8FD9\u662F\u9646\u8861\u7684\u9879\u76EE\u4ECB\u7ECD\uFF0C\u9700\u4E0E\u5B9E\u9645\u4E1A\u52A1\u8BB0\u5F55\u6838\u5BF9\u3002"
+        heading: []
+        rows: []
+  - id: lin-role
+    title: "\u6797\u4E54\u7684\u8EAB\u4EFD\u8BB0\u5F55"
+    subtitle: 
+    type: note
+    category: "\u8C08\u8BDD"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u6797\u4E54\u7684\u8EAB\u4EFD\u8BB0\u5F55"
+      issuer: "\u8C08\u8BDD\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-lin-role
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u6797\u4E54\uFF0C\u8D22\u52A1\u7ECF\u529E\u3002\u53EF\u63D0\u4F9B\u6388\u6743\u8D26\u6237\u526F\u672C\u3001\u94F6\u884C\u6D41\u6C34\u53CA\u4ED8\u6B3E\u6267\u884C\u8BB0\u5F55\u4F9B\u6838\u5BF9\u3002\u804C\u4F4D\u4E0D\u7B49\u4E8E\u8D44\u91D1\u6700\u7EC8\u63A7\u5236\u6743\u3002"
+        heading: []
+        rows: []
+  - id: private-invitation
+    title: "\u79C1\u4EBA\u8FFD\u52A0\u9080\u8BF7"
+    subtitle: 
+    type: note
+    category: "\u8C08\u8BDD"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u79C1\u4EBA\u8FFD\u52A0\u9080\u8BF7"
+      issuer: "\u8C08\u8BDD\u5F52\u6863"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-private-invitation
+      sections:
+      - kind: text
+        title: "\u8BB0\u5F55\u5185\u5BB9"
+        text: "\u9646\u8861\uFF1A\u201C\u53EF\u4EE5\u5355\u72EC\u7ED9\u4F60\u767B\u8BB0\u4E00\u6B21\u8BA4\u8D2D\uFF0C\u672C\u6708\u6709\u6548\u3002\u9996\u6B21\u7EA6\u5B9A\u7ED3\u7B97\u5728\u4E0B\u4E2A\u6708\u6708\u521D\uFF0C\u6309\u5B9E\u9645\u5929\u6570\u7B97\u3002\u8FFD\u52A0\u4E0D\u4FDD\u8BC1\u9000\u51FA\u83B7\u6279\uFF0C\u4E5F\u4E0D\u4FDD\u8BC1\u4F18\u5148\u4ED8\u6B3E\u3002\u201D"
+        heading: []
+        rows: []
+  - id: conclusion-zhou
+    title: "\u5468\u5C9A\u62FF\u5230\u4E86\u6536\u76CA\uFF0C\u4F46\u662F\u5BF9\u516C\u53F8\u7ECF\u8425\u60C5\u51B5\u5E76\u4E0D\u6E05\u695A"
+    subtitle: 
+    type: conclusion
+    category: "\u7ED3\u8BBA"
+    art: 
+    unlockQuestions:
+    - zhou-1
+    - zhou-2
+    - zhou-3
+    - zhou-4
+    questions: []
+    record:
+      title: "\u5468\u5C9A\u62FF\u5230\u4E86\u6536\u76CA\uFF0C\u4F46\u662F\u5BF9\u516C\u53F8\u7ECF\u8425\u60C5\u51B5\u5E76\u4E0D\u6E05\u695A"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-conclusion-zhou
+      sections:
+      - kind: text
+        title: "\u6838\u5BF9\u8BB0\u5F55"
+        text: "\u5468\u5C9A\u5B9E\u9645\u6536\u5230\u94B1\uFF0C\u4F46\u5BF9\u5177\u4F53\u4EA4\u6613\u53CA\u516C\u53F8\u7ECF\u8425\u60C5\u51B5\u5E76\u4E0D\u6E05\u695A\uFF1B\u5979\u7684\u540D\u4E49\u8BA4\u8D2D\u672C\u91D1\u5C1A\u672A\u9000\u51FA\u3002"
+        heading: []
+        rows: []
+  - id: conclusion-business
+    title: "\u6708\u62A5\u4E0E\u5B9E\u9645\u4E1A\u52A1\u6838\u9A8C\u4E0D\u7B26"
+    subtitle: 
+    type: conclusion
+    category: "\u7ED3\u8BBA"
+    art: 
+    unlockQuestions:
+    - project-1
+    - project-2
+    - project-3
+    questions: []
+    record:
+      title: "\u6708\u62A5\u4E0E\u5B9E\u9645\u4E1A\u52A1\u6838\u9A8C\u4E0D\u7B26"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-conclusion-business
+      sections:
+      - kind: text
+        title: "\u6838\u5BF9\u8BB0\u5F55"
+        text: "\u540C\u4E00JD-01\u9879\u76EE\u3001\u540C\u4E001\u20143\u6708\u671F\u95F4\uFF0C\u6708\u62A5\u5217\u6709\u7ECF\u8425\u6536\u76CA\uFF0C\u5B8C\u6574\u4E1A\u52A1\u53CA\u8D26\u7C3F\u6838\u9A8C\u4E0D\u652F\u6301\u8BE5\u6536\u76CA\u3002"
+        heading: []
+        rows: []
+  - id: conclusion-transfer
+    title: "\u5185\u90E8\u8F6C\u8D26\u6CA1\u6709\u4EA7\u751F\u65B0\u8D44\u4EA7"
+    subtitle: 
+    type: conclusion
+    category: "\u7ED3\u8BBA"
+    art: 
+    unlockQuestions:
+    - accounts-2
+    - accounts-3
+    questions: []
+    record:
+      title: "\u5185\u90E8\u8F6C\u8D26\u6CA1\u6709\u4EA7\u751F\u65B0\u8D44\u4EA7"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-conclusion-transfer
+      sections:
+      - kind: text
+        title: "\u6838\u5BF9\u8BB0\u5F55"
+        text: "7,000\u5143\u5728\u5E73\u53F0\u4E24\u6237\u4E4B\u95F4\u5212\u8F6C\uFF0C\u4E0D\u80FD\u628A\u8F6C\u51FA\u8BB0\u5F55\u4E0E\u671F\u672B\u4F59\u989D\u91CD\u590D\u8BA1\u5165\u8D44\u4EA7\uFF0C\u4E5F\u4E0D\u80FD\u5F53\u4F5C\u65B0\u589E\u7ECF\u8425\u5229\u6DA6\u3002"
+        heading: []
+        rows: []
+  - id: conclusion-period
+    title: "\u5341\u4E07\u5143\u5DEE\u989D\u4E0D\u80FD\u76F4\u63A5\u8BA4\u5B9A\u4E3A\u672C\u671F\u5931\u8E2A"
+    subtitle: 
+    type: conclusion
+    category: "\u7ED3\u8BBA"
+    art: 
+    unlockQuestions:
+    - accounts-4
+    questions: []
+    record:
+      title: "\u5341\u4E07\u5143\u5DEE\u989D\u4E0D\u80FD\u76F4\u63A5\u8BA4\u5B9A\u4E3A\u672C\u671F\u5931\u8E2A"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-conclusion-period
+      sections:
+      - kind: text
+        title: "\u6838\u5BF9\u8BB0\u5F55"
+        text: "\u5B58\u7EED\u5408\u540C\u672C\u91D1\u548C1\u20143\u6708\u7684\u5165\u6B3E\u4E0D\u662F\u540C\u4E00\u7EDF\u8BA1\u5BF9\u8C61\u548C\u671F\u95F4\uFF0C\u5DEE\u989D\u4E0D\u8DB3\u4EE5\u8BC1\u660E\u672C\u671F\u5931\u8E2A\uFF1B\u4E5F\u4E0D\u80FD\u56E0\u6B64\u6392\u9664\u5176\u4ED6\u8D44\u91D1\u95EE\u9898\u3002"
+        heading: []
+        rows: []
+  - id: conclusion-payment
+    title: "\u65B0\u8BA4\u8D2D\u6B3E\u88AB\u7528\u4E8E\u652F\u4ED8\u65E7\u5BA2\u6237\u6536\u76CA"
+    subtitle: 
+    type: conclusion
+    category: "\u7ED3\u8BBA"
+    art: 
+    unlockQuestions:
+    - payouts-1
+    - payouts-2
+    - payouts-3
+    questions: []
+    record:
+      title: "\u65B0\u8BA4\u8D2D\u6B3E\u88AB\u7528\u4E8E\u652F\u4ED8\u65E7\u5BA2\u6237\u6536\u76CA"
+      issuer: "\u8C03\u67E5\u8BB0\u5F55"
+      date: "4\u67081\u65E5"
+      number: JD-CARD-conclusion-payment
+      sections:
+      - kind: text
+        title: "\u6838\u5BF9\u8BB0\u5F55"
+        text: "\u5B8C\u6574C\u6237\u6D41\u6C34\u4E0E\u4ED8\u6B3E\u6307\u4EE4\u6216\u5230\u8D26\u6C47\u603B\u6309\u6267\u884C\u53F7\u5BF9\u5E94\uFF0C\u53EF\u6838\u5B9E\u4E09\u671F\u65B0\u8BA4\u8D2D\u6B3E\u7528\u4E8E\u652F\u4ED8\u65E7\u5BA2\u6237\u6536\u76CA\u3002\u6B64\u7ED3\u8BBA\u5C5E\u4E8E\u5386\u53F21\u20143\u6708\u8D44\u6599\uFF0C\u4E0D\u81EA\u52A8\u5957\u7528\u5230\u73A9\u5BB6\u540E\u7EED\u5B9E\u9645\u5230\u8D26\u3002"
+        heading: []
+        rows: []
+  - id: P02
+    title: "\u672C\u4EBA\u4ED8\u6B3E\u6267\u884C\u8BB0\u5F55"
+    subtitle: "\u672C\u4EBA\u8BB0\u5F55"
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u672C\u4EBA\u4ED8\u6B3E\u6267\u884C\u8BB0\u5F55"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC \xB7 \u672C\u4EBA\u4E1A\u52A1\u767B\u8BB0"
+      date: 
+      number: P02
+      sections: []
+  - id: P03
+    title: "\u672C\u4EBA\u8D44\u91D1\u53BB\u5411\u6838\u9A8C"
+    subtitle: "\u672C\u4EBA\u8BB0\u5F55"
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u672C\u4EBA\u8D44\u91D1\u53BB\u5411\u6838\u9A8C"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC \xB7 \u672C\u4EBA\u4E1A\u52A1\u767B\u8BB0"
+      date: 
+      number: P03
+      sections: []
+  - id: C01
+    title: "\u6298\u4EF7\u9000\u51FA\u7533\u8BF7"
+    subtitle: "\u672C\u4EBA\u8BB0\u5F55"
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u6298\u4EF7\u9000\u51FA\u7533\u8BF7"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC \xB7 \u672C\u4EBA\u4E1A\u52A1\u767B\u8BB0"
+      date: 
+      number: C01
+      sections: []
+  - id: C02
+    title: "\u672C\u4EBA\u8D44\u91D1\u6D41\u6C34"
+    subtitle: "\u672C\u4EBA\u8BB0\u5F55"
+    type: document
+    category: "\u8D44\u6599"
+    art: 
+    unlockQuestions: []
+    questions: []
+    record:
+      title: "\u672C\u4EBA\u8D44\u91D1\u6D41\u6C34"
+      issuer: "\u91D1\u9F0E\u8D22\u5BCC \xB7 \u672C\u4EBA\u4E1A\u52A1\u767B\u8BB0"
+      date: 
+      number: C02
+      sections: []
+  reportFields:
+  - id: story
+    label: "\u4ECE\u6536\u5230\u9080\u8BF7\u5230\u73B0\u5728\uFF0C\u4F60\u7ECF\u5386\u4E86\u4EC0\u4E48\uFF1F\u8BF7\u6839\u636E\u73A9\u5BB6\u89C6\u89D2\u8FD8\u539F\u6574\u4E2A\u6545\u4E8B\u3002"
+  - id: relationships
+    label: "\u68B3\u7406\u9646\u8861\u3001\u5468\u5C9A\u3001\u6797\u4E54\u7684\u4EBA\u7269\u5173\u7CFB\u3002\u4ED6\u4EEC\u4E4B\u95F4\u3001\u4E0E\u4F60\u4E4B\u95F4\u662F\u4EC0\u4E48\u5173\u7CFB\uFF1F"
+  - id: responsibility
+    label: "\u4F60\u8BA4\u4E3A\u8C01\u5E94\u5F53\u4E3A\u8FD9\u4EF6\u4E8B\u8D1F\u8D23\uFF1F"
+  - id: consequence
+    label: "\u4F60\u8BA4\u4E3A\u4ED6\u5E94\u8BE5\u53D7\u5230\uFF0F\u4ED8\u51FA\u600E\u6837\u7684\u4EE3\u4EF7\uFF1F"

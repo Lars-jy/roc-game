@@ -1,0 +1,2631 @@
+{
+  "cards": [
+    {
+      "id": "company",
+      "title": "金鼎财富",
+      "subtitle": "",
+      "type": "organization",
+      "category": "机构",
+      "art": "investigation-v1/project-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "金鼎财富",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-company",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "邀请函发起机构：金鼎财富客户服务组。会面地点为金鼎大厦的金鼎财富会客室，本次交流介绍“稳盈计划”。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "invitation",
+      "title": "邀请函",
+      "subtitle": "这封信把我带到了哪里",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/invitation-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "invitation-1",
+          "prompt": "谁发出了这封邀请？",
+          "type": "link",
+          "hint": "看邀请函的抬头与落款。",
+          "result": "邀请由金鼎财富客户服务组发出。",
+          "allowed": [
+            "company"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "invitation-2",
+          "prompt": "是谁推荐了我？",
+          "type": "link",
+          "hint": "看邀请函中的推荐人。",
+          "result": "周岚引荐主角。",
+          "allowed": [
+            "zhou"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "invitation-3",
+          "prompt": "谁负责接待我？",
+          "type": "link",
+          "hint": "看会面安排中的接待人员。",
+          "result": "客户经理陆衡负责接待。",
+          "allowed": [
+            "lu"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "invitation-4",
+          "prompt": "邀请我了解什么？",
+          "type": "link",
+          "hint": "看邀请函的会面主题。",
+          "result": "本次会面介绍稳盈计划。",
+          "allowed": [
+            "project"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        }
+      ],
+      "record": {
+        "title": "私人投资交流邀请函",
+        "issuer": "金鼎财富 · 资料归档",
+        "date": "4月1日",
+        "number": "JD-CARD-INV",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "尊敬的受邀嘉宾",
+            "text": "经周岚女士推荐，诚邀您莅临金鼎财富，参加“稳盈计划”专场投资交流。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "接待安排",
+            "text": "本次会面由客户经理陆衡先生接待，为您介绍项目运作、收益分配及认购安排，项目说明及认购资料将于会面时提供。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "会面地点",
+            "text": "金鼎大厦 · 金鼎财富会客室",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "落款",
+            "text": "金鼎财富\n客户服务组",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhou",
+      "title": "周岚",
+      "subtitle": "朋友 · 认购客户",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/zhou-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "zhou-1",
+          "prompt": "她为什么向我推荐项目？",
+          "type": "link",
+          "hint": "回看周岚介绍自己经历时的说法。",
+          "result": "她连续收到钱，因此相信项目。",
+          "allowed": [
+            "zhou-income"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "zhou-2",
+          "prompt": "三个月实际收到了多少？",
+          "type": "number",
+          "hint": "按回单日期分期，再核对合计。",
+          "result": "三个月各收到4,800元，累计14,400元。",
+          "allowed": [
+            "D03"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": [
+            {
+              "id": "period",
+              "label": "每期",
+              "expected": 4800,
+              "unit": "元"
+            },
+            {
+              "id": "total",
+              "label": "累计共",
+              "expected": 14400,
+              "unit": "元"
+            }
+          ]
+        },
+        {
+          "id": "zhou-3",
+          "prompt": "她的六万本金现在在哪？",
+          "type": "link",
+          "hint": "对照认购登记中的存续本金与她的回答。",
+          "result": "名义认购本金仍在稳盈计划中，尚未结清或退回本人。不能据此断定平台另存有完整六万元现金。",
+          "allowed": [
+            "D09",
+            "zhou-principal"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "zhou-4",
+          "prompt": "她对项目的了解程度",
+          "type": "link",
+          "hint": "回看她对具体交易的回答。",
+          "result": "她知道自己的到账经历，对具体交易及公司经营情况并不清楚。",
+          "allowed": [
+            "zhou-knowledge"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        }
+      ],
+      "record": {
+        "title": "周岚",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-zhou",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "朋友 · 认购客户",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "lu",
+      "title": "陆衡",
+      "subtitle": "客户经理",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/lu-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "lu-1",
+          "prompt": "他在这次会面中是什么身份？",
+          "type": "link",
+          "hint": "查阅邀请函的接待安排。",
+          "result": "客户经理、项目接待人。",
+          "allowed": [
+            "invitation"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "lu-2",
+          "prompt": "他介绍的月约定收益是多少？",
+          "type": "number",
+          "hint": "对照产品说明与协议中的收益比例。",
+          "result": "月约定收益为8%；这是项目条款中的约定。",
+          "allowed": [
+            "D01",
+            "D02"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": [
+            {
+              "id": "rate",
+              "label": "每月",
+              "expected": 8,
+              "unit": "%"
+            }
+          ]
+        },
+        {
+          "id": "lu-3",
+          "prompt": "他声称项目靠什么赚钱？",
+          "type": "link",
+          "hint": "回看他对收益来源的介绍。",
+          "result": "陆衡称团队通过价差交易产生收益。此处记录他的说法。",
+          "allowed": [
+            "lu-pitch"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        }
+      ],
+      "record": {
+        "title": "陆衡",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-lu",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "客户经理",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "project",
+      "title": "稳盈计划",
+      "subtitle": "JD-01 · 经营核验",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/project-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "project-1",
+          "prompt": "月报声称每期赚了多少？",
+          "type": "number",
+          "hint": "看1—3月的“可分配经营收益”行。",
+          "result": "月报列示每期可分配经营收益8,000元，三期24,000元。",
+          "allowed": [
+            "D04"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": [
+            {
+              "id": "period",
+              "label": "每期",
+              "expected": 8000,
+              "unit": "元"
+            },
+            {
+              "id": "total",
+              "label": "三期共",
+              "expected": 24000,
+              "unit": "元"
+            }
+          ]
+        },
+        {
+          "id": "project-2",
+          "prompt": "实际核验出的经营利润是多少？",
+          "type": "number",
+          "hint": "确认核验的项目、期间与经营利润栏目。",
+          "result": "同项目、同期间的业务与账簿核验结果为0元。",
+          "allowed": [
+            "D05"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": [
+            {
+              "id": "profit",
+              "label": "三期共",
+              "expected": 0,
+              "unit": "元"
+            }
+          ]
+        },
+        {
+          "id": "project-3",
+          "prompt": "月报的经营收益与业务核验相符吗？",
+          "type": "boolean",
+          "hint": "两份材料是否在谈同一项目、同一期间和同一种收益？",
+          "result": "同项目、同期间的两份记录不相符。",
+          "allowed": [
+            "D04",
+            "D05"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": []
+        }
+      ],
+      "record": {
+        "title": "稳盈计划",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-project",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "JD-01 · 经营核验",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "lin",
+      "title": "林乔",
+      "subtitle": "付款资料核对",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/lin-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "lin-1",
+          "prompt": "她在公司的职位",
+          "type": "link",
+          "hint": "回看林乔的身份记录。",
+          "result": "财务经办。这个职位本身不证明她拥有最终审批权或知悉全部安排。",
+          "allowed": [
+            "lin-role"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "lin-2",
+          "prompt": "截至3月31日，丙未逐月领到960元，已拖欠吗？",
+          "type": "boolean",
+          "hint": "先核对丙的批次、锁定期限和约定支付日。",
+          "result": "尚未到4月1日约定支付日，不能据此认定拖欠。",
+          "allowed": [
+            "D02",
+            "D09"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "lin-3",
+          "prompt": "丙约定4月1日应结算多少？",
+          "type": "number",
+          "hint": "区分到期本金、累计收益与计划合计。",
+          "result": "约定本金12,000元及累计收益2,880元，合计14,880元；应付不等于实际已付。",
+          "allowed": [
+            "D02",
+            "D12A"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": [
+            {
+              "id": "principal",
+              "label": "本金",
+              "expected": 12000,
+              "unit": "元"
+            },
+            {
+              "id": "interest",
+              "label": "累计收益",
+              "expected": 2880,
+              "unit": "元"
+            },
+            {
+              "id": "total",
+              "label": "本息共",
+              "expected": 14880,
+              "unit": "元"
+            }
+          ]
+        }
+      ],
+      "record": {
+        "title": "林乔",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-lin",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "付款资料核对",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "accounts",
+      "title": "C户与M户",
+      "subtitle": "历史1—3月 · 截至3月31日",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/accounts-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "accounts-1",
+          "prompt": "两个账户属于谁？",
+          "type": "link",
+          "hint": "核对账户名称及控制关系。",
+          "result": "C户、M户均属于金鼎财富平台，现有资料没有证明陆衡个人控制账户。",
+          "allowed": [
+            "D06"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "accounts-2",
+          "prompt": "C户转给M户的7,000元，是新增利润吗？",
+          "type": "boolean",
+          "hint": "先对同一笔TRF执行号，再看两户归属。",
+          "result": "这是平台内部划转，不产生新增利润或资产。",
+          "allowed": [
+            "D06",
+            "D07",
+            "D08"
+          ],
+          "maximum": 3,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "accounts-3",
+          "prompt": "截止日两户合计还有多少钱？",
+          "type": "number",
+          "hint": "同一截止日的余额合计，不要再加内部转出记录。",
+          "result": "C户0元、M户7,000元，两户合计7,000元。",
+          "allowed": [
+            "D07",
+            "D08"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": [
+            {
+              "id": "c",
+              "label": "C户",
+              "expected": 0,
+              "unit": "元"
+            },
+            {
+              "id": "m",
+              "label": "M户",
+              "expected": 7000,
+              "unit": "元"
+            },
+            {
+              "id": "total",
+              "label": "两户共",
+              "expected": 7000,
+              "unit": "元"
+            }
+          ]
+        },
+        {
+          "id": "accounts-4",
+          "prompt": "合同与本期入款的十万元差额，能直接算本期失踪吗？",
+          "type": "boolean",
+          "hint": "分别核对合同存续金额与流水起止期间。",
+          "result": "存续合同与本期入款的对象、期间不同，不能直接相减认定本期失踪。",
+          "allowed": [
+            "D09",
+            "D07"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "accounts-5",
+          "prompt": "同截止日核实到的资金和项目资产共多少？",
+          "type": "number",
+          "hint": "看历史资产核对表的截止日与完整核对范围。",
+          "result": "截至3月31日，已核实资金及项目资产合计7,000元。",
+          "allowed": [
+            "D13"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": [
+            {
+              "id": "assets",
+              "label": "合计",
+              "expected": 7000,
+              "unit": "元"
+            }
+          ]
+        }
+      ],
+      "record": {
+        "title": "C户与M户",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-accounts",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "历史1—3月 · 截至3月31日",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "payouts",
+      "title": "旧客户付款",
+      "subtitle": "从入款追到实际付款",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/payouts-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "payouts-1",
+          "prompt": "三期新客户认购款进入C户，共多少？",
+          "type": "number",
+          "hint": "核对IN执行号和相应的认购资金登记。",
+          "result": "三期新认购款共31,000元进入C户。",
+          "allowed": [
+            "D06",
+            "D07"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": [
+            {
+              "id": "total",
+              "label": "三期共",
+              "expected": 31000,
+              "unit": "元"
+            }
+          ]
+        },
+        {
+          "id": "payouts-2",
+          "prompt": "三期旧客户实际收到多少收益款？",
+          "type": "number",
+          "hint": "按客户和三期到账金额汇总。",
+          "result": "周岚14,400元、陈岳9,600元，旧客户合计24,000元。",
+          "allowed": [
+            "D11"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": [
+            {
+              "id": "zhou",
+              "label": "周岚",
+              "expected": 14400,
+              "unit": "元"
+            },
+            {
+              "id": "chen",
+              "label": "陈岳",
+              "expected": 9600,
+              "unit": "元"
+            },
+            {
+              "id": "total",
+              "label": "合计",
+              "expected": 24000,
+              "unit": "元"
+            }
+          ]
+        },
+        {
+          "id": "payouts-3",
+          "prompt": "哪些材料能追出旧客户收益的付款来源？",
+          "type": "link",
+          "hint": "完整来源和付款用途需要两端对应，执行号要能对上。",
+          "result": "完整C户流水结合付款指令或实际到账汇总，可追到新认购款被用于支付旧客收益。",
+          "allowed": [
+            "D07",
+            "D10",
+            "D11"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": []
+        }
+      ],
+      "record": {
+        "title": "旧客户付款",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-payouts",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "从入款追到实际付款",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "crisis",
+      "title": "付款延期",
+      "subtitle": "重新审视解释与追加",
+      "type": "task",
+      "category": "调查",
+      "art": "investigation-v1/crisis-v1",
+      "unlockQuestions": [],
+      "questions": [
+        {
+          "id": "crisis-1",
+          "prompt": "通知给延期的解释是什么？",
+          "type": "link",
+          "hint": "先查看实际送达通知的说明。",
+          "result": "通知称系统调整。此处只记录通知给出的解释。",
+          "allowed": [
+            "D12B"
+          ],
+          "maximum": 1,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "crisis-2",
+          "prompt": "系统调整能消除已经核实的付款来源矛盾吗？",
+          "type": "boolean",
+          "hint": "把通知解释与先前的经营、付款核对分别比较。",
+          "result": "系统调整没有回答经营收益与已核实付款来源之间的矛盾。",
+          "allowed": [
+            "D12B",
+            "conclusion-business",
+            "conclusion-payment"
+          ],
+          "maximum": 3,
+          "expected": false,
+          "fields": []
+        },
+        {
+          "id": "crisis-3",
+          "prompt": "追加认购能保证本金优先退出吗？",
+          "type": "boolean",
+          "hint": "核对私人邀请和本人条款对追加、退出的分别约定。",
+          "result": "追加与退出分别办理，没有优先退本保证。",
+          "allowed": [
+            "private-invitation",
+            "P01"
+          ],
+          "maximum": 2,
+          "expected": false,
+          "fields": []
+        }
+      ],
+      "record": {
+        "title": "付款延期",
+        "issuer": "调查工作台",
+        "date": "4月1日",
+        "number": "JD-CARD-crisis",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "调查对象",
+            "text": "重新审视解释与追加",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D01",
+      "title": "产品说明",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "稳盈计划产品说明及认购邀约",
+        "issuer": "金鼎财富",
+        "date": "4月1日",
+        "number": "JD-SY-INV-01",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "产品说明",
+            "text": "本计划围绕JD-01价差交易项目运行。平台声称采用专业交易模型，可在市场涨跌中持续取得收益，并按月向客户支付固定8%的收益；平台同时作出本金安全承诺。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "table",
+            "title": "产品要素",
+            "text": "",
+            "heading": [
+              "项目",
+              "内容"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "产品名称",
+                  "稳盈计划"
+                ]
+              },
+              {
+                "cells": [
+                  "项目编号",
+                  "JD-01"
+                ]
+              },
+              {
+                "cells": [
+                  "投入方式",
+                  "客户自行选择认购金额"
+                ]
+              },
+              {
+                "cells": [
+                  "收益来源",
+                  "JD-01项目实际经营成果（平台说明）"
+                ]
+              },
+              {
+                "cells": [
+                  "宣传收益",
+                  "每月固定8%"
+                ]
+              },
+              {
+                "cells": [
+                  "服务窗口",
+                  "七号业务柜台"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "办理事项",
+            "text": "客户可先查看合同与项目资料。旧客可提交退出申请，实际支付按当期兑付安排处理；体验批次另见《月结体验批次认购确认书》。资料递送可选择纸质副本或柜台查阅。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D02",
+      "title": "认购协议",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "认购与收益分配协议（节选）",
+        "issuer": "金鼎财富",
+        "date": "3月31日",
+        "number": "JD-AG-01",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "第一条 项目及账户",
+            "text": "本计划披露的唯一投资项目为JD-01价差交易。平台对客说明的“投资收益”来自该项目实际经营成果。认购与兑付经平台控制的C户、M户办理；账户脱敏信息见账户核对单。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "第二条 收益约定",
+            "text": "旧客组按存续认购本金每月8%支付约定收益。新客丙、丁、戊分别自认购日起锁定三个月，收益按月8%单利累计，到期与本金一并支付；锁定期间不逐月支付。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "第三条 收益展示",
+            "text": "平台会提供项目月报和客户收益记录。账户中的待付记录与银行实际到账分别登记，客户可申请核对支付流水。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "第四条 退出申请",
+            "text": "旧客可向柜台提交退出申请，是否已支付以银行到账记录为准。月结体验批次适用单独确认书，不沿用三个月锁定条款。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "第五条 资料与通知",
+            "text": "对客资料包括项目说明、月报和付款记录。交易明细以模型保密为由另行管理；合同通知采用柜台公告或书面送达。客户可保留合同及付款凭证副本。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "第六条 文件管理",
+            "text": "本节选对应项目及收益口径条款，完整协议编号与本页一致。资料归档由客户服务组办理，双方各持副本一份。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D03",
+      "title": "周岚的银行回单",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "investigation-v1/payouts-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "客户入账回单（周岚）",
+        "issuer": "澄川银行",
+        "date": "4月1日",
+        "number": "HC-RC-ZL-03",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "已核对收款记录",
+            "text": "",
+            "heading": [
+              "日期",
+              "回单编号",
+              "交易流水号",
+              "付款人",
+              "收款人",
+              "入账金额",
+              "用途"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1月31日",
+                  "RCPT-101",
+                  "PAY-101",
+                  "金鼎财富C户",
+                  "周岚",
+                  "4800",
+                  "经营收益"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "RCPT-201",
+                  "PAY-201",
+                  "金鼎财富C户",
+                  "周岚",
+                  "4800",
+                  "经营收益"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "RCPT-301",
+                  "PAY-301",
+                  "金鼎财富C户",
+                  "周岚",
+                  "4800",
+                  "经营收益"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "账户信息",
+            "text": "付款账号：3100 **** **** 0101；收款账号：6228 **** **** 0601。币种：人民币。记账状态：三笔均已入账。回单打印日期为模拟年度4月1日。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "回单说明",
+            "text": "本回单记录银行入账事实，用途字段来自付款指令。请核对收款人、金额和交易流水号；重复打印不重复记账。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D04",
+      "title": "项目月报",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "investigation-v1/project-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "JD-01项目收益及分配月报",
+        "issuer": "金鼎财富",
+        "date": "3月31日",
+        "number": "JD-01-YB-03",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "项目经营与分配",
+            "text": "",
+            "heading": [
+              "项目",
+              "1月",
+              "2月",
+              "3月",
+              "三期累计/期末"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "价差交易收益",
+                  "12800",
+                  "14600",
+                  "13900",
+                  "41300"
+                ]
+              },
+              {
+                "cells": [
+                  "利息及其他项目收益",
+                  "200",
+                  "300",
+                  "100",
+                  "600"
+                ]
+              },
+              {
+                "cells": [
+                  "收益合计",
+                  "13000",
+                  "14900",
+                  "14000",
+                  "41900"
+                ]
+              },
+              {
+                "cells": [
+                  "交易手续费",
+                  "1200",
+                  "1500",
+                  "1300",
+                  "4000"
+                ]
+              },
+              {
+                "cells": [
+                  "清算服务费",
+                  "800",
+                  "1100",
+                  "900",
+                  "2800"
+                ]
+              },
+              {
+                "cells": [
+                  "项目管理服务费",
+                  "1800",
+                  "2400",
+                  "2200",
+                  "6400"
+                ]
+              },
+              {
+                "cells": [
+                  "资讯与数据服务费",
+                  "700",
+                  "900",
+                  "800",
+                  "2400"
+                ]
+              },
+              {
+                "cells": [
+                  "其他运营费用",
+                  "500",
+                  "1000",
+                  "800",
+                  "2300"
+                ]
+              },
+              {
+                "cells": [
+                  "费用合计",
+                  "5000",
+                  "6900",
+                  "6000",
+                  "17900"
+                ]
+              },
+              {
+                "cells": [
+                  "项目经营净收益",
+                  "8000",
+                  "8000",
+                  "8000",
+                  "24000"
+                ]
+              },
+              {
+                "cells": [
+                  "期初未分配收益",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "cells": [
+                  "本期经营净收益",
+                  "8000",
+                  "8000",
+                  "8000",
+                  "24000"
+                ]
+              },
+              {
+                "cells": [
+                  "以前期间调整",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              },
+              {
+                "cells": [
+                  "可分配经营收益",
+                  "8000",
+                  "8000",
+                  "8000",
+                  "24000"
+                ]
+              },
+              {
+                "cells": [
+                  "已分配收益（旧客组）",
+                  "8000",
+                  "8000",
+                  "8000",
+                  "24000"
+                ]
+              },
+              {
+                "cells": [
+                  "期末未分配收益",
+                  "0",
+                  "0",
+                  "0",
+                  "0"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "附注",
+            "text": "交易明细涉及模型保密，未随表提供。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D05",
+      "title": "独立业务核验",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "JD-01项目托管与业务核验回复",
+        "issuer": "澄川项目核验中心",
+        "date": "4月1日",
+        "number": "HY-JD-003",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "致送对象",
+            "text": "金鼎财富JD-01项目资料核验申请方：",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "核验范围",
+            "text": "根据本案授权，对合同指定的唯一JD-01项目在模拟年度1月1日至3月31日的全部委托、成交、结算记录及完整对应项目账簿进行核验。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "table",
+            "title": "核验结果",
+            "text": "",
+            "heading": [
+              "核验项目",
+              "第1期",
+              "第2期",
+              "第3期",
+              "三期合计",
+              "单位"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "委托数量",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "笔"
+                ]
+              },
+              {
+                "cells": [
+                  "成交数量",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "笔"
+                ]
+              },
+              {
+                "cells": [
+                  "已实现经营利润",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "元"
+                ]
+              },
+              {
+                "cells": [
+                  "项目回款",
+                  "0",
+                  "0",
+                  "0",
+                  "0",
+                  "元"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "账簿核对",
+            "text": "平台提交的完整对应项目账簿中，无其他实际执行项目。上述利润结果结合全部业务记录与账簿核验形成，不仅依据回款数额判断。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "适用范围",
+            "text": "本回复仅核验上述项目与期间的业务情况，不单独认定对客付款来源。经办、复核按授权资料办理，资料递送为书面副本。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D06",
+      "title": "账户关系表",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "项目账户及认购资金核对表",
+        "issuer": "金鼎财富资料核对组",
+        "date": "4月1日",
+        "number": "JD-ZH-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "账户登记",
+            "text": "",
+            "heading": [
+              "户别",
+              "账户名",
+              "开户机构",
+              "脱敏账号",
+              "用途"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "C",
+                  "金鼎财富",
+                  "澄川银行",
+                  "3100 **** **** 0101",
+                  "认购收款及对客支付"
+                ]
+              },
+              {
+                "cells": [
+                  "M",
+                  "金鼎财富",
+                  "澄川银行",
+                  "3100 **** **** 0102",
+                  "留存资金"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "认购与入账对应",
+            "text": "",
+            "heading": [
+              "客户",
+              "合同编号",
+              "认购日期",
+              "认购本金",
+              "入账流水号",
+              "资金性质"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "丙",
+                  "CN-B-001",
+                  "1月1日",
+                  "12000",
+                  "IN-101",
+                  "认购本金"
+                ]
+              },
+              {
+                "cells": [
+                  "丁",
+                  "CN-D-001",
+                  "2月1日",
+                  "10000",
+                  "IN-201",
+                  "认购本金"
+                ]
+              },
+              {
+                "cells": [
+                  "戊",
+                  "CN-W-001",
+                  "3月1日",
+                  "9000",
+                  "IN-301",
+                  "认购本金"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "核对范围",
+            "text": "客户合同、银行账户授权资料及完整平台账户清单相互核对；历史三期仅涉及上述两户。C转M为同一平台内部转账，不能据此认作对外投资支出。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D07",
+      "title": "C户完整流水",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "investigation-v1/accounts-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "账户交易明细（C户）",
+        "issuer": "澄川银行",
+        "date": "4月1日",
+        "number": "HC-C-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "完整交易明细",
+            "text": "",
+            "heading": [
+              "记账日期",
+              "交易流水号",
+              "交易对方",
+              "摘要",
+              "收入金额",
+              "支出金额",
+              "交易后余额"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1月1日",
+                  "IN-101",
+                  "丙",
+                  "认购本金",
+                  "12000",
+                  "0",
+                  "12000"
+                ]
+              },
+              {
+                "cells": [
+                  "1月31日",
+                  "PAY-101",
+                  "周岚",
+                  "经营收益",
+                  "0",
+                  "4800",
+                  "7200"
+                ]
+              },
+              {
+                "cells": [
+                  "1月31日",
+                  "PAY-102",
+                  "陈岳",
+                  "经营收益",
+                  "0",
+                  "3200",
+                  "4000"
+                ]
+              },
+              {
+                "cells": [
+                  "1月31日",
+                  "TRF-101",
+                  "金鼎财富M户",
+                  "内部划转",
+                  "0",
+                  "4000",
+                  "0"
+                ]
+              },
+              {
+                "cells": [
+                  "2月1日",
+                  "IN-201",
+                  "丁",
+                  "认购本金",
+                  "10000",
+                  "0",
+                  "10000"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "PAY-201",
+                  "周岚",
+                  "经营收益",
+                  "0",
+                  "4800",
+                  "5200"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "PAY-202",
+                  "陈岳",
+                  "经营收益",
+                  "0",
+                  "3200",
+                  "2000"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "TRF-201",
+                  "金鼎财富M户",
+                  "内部划转",
+                  "0",
+                  "2000",
+                  "0"
+                ]
+              },
+              {
+                "cells": [
+                  "3月1日",
+                  "IN-301",
+                  "戊",
+                  "认购本金",
+                  "9000",
+                  "0",
+                  "9000"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "PAY-301",
+                  "周岚",
+                  "经营收益",
+                  "0",
+                  "4800",
+                  "4200"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "PAY-302",
+                  "陈岳",
+                  "经营收益",
+                  "0",
+                  "3200",
+                  "1000"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "TRF-301",
+                  "金鼎财富M户",
+                  "内部划转",
+                  "0",
+                  "1000",
+                  "0"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "账户及区间",
+            "text": "账户名：金鼎财富；账号：3100 **** **** 0101。核对区间：模拟年度1月1日至3月31日。每期C户期初余额为0，表列区间全部收支，无其他入款及未列交易。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "记录说明",
+            "text": "摘要为银行记账摘要，相关合同性质及付款用途可另行核对。收入和支出合计均为31,000元，区间期末余额0元。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D08",
+      "title": "M户流水",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "investigation-v1/accounts-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "账户交易明细（M户）",
+        "issuer": "澄川银行",
+        "date": "4月1日",
+        "number": "HC-M-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "完整交易明细",
+            "text": "",
+            "heading": [
+              "记账日期",
+              "交易流水号",
+              "交易对方",
+              "摘要",
+              "收入金额",
+              "支出金额",
+              "交易后余额"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1月31日",
+                  "TRF-101",
+                  "金鼎财富C户",
+                  "内部转入",
+                  "4000",
+                  "0",
+                  "4000"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "TRF-201",
+                  "金鼎财富C户",
+                  "内部转入",
+                  "2000",
+                  "0",
+                  "6000"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "TRF-301",
+                  "金鼎财富C户",
+                  "内部转入",
+                  "1000",
+                  "0",
+                  "7000"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "账户及区间",
+            "text": "账户名：金鼎财富；账号：3100 **** **** 0102。区间：模拟年度1月1日至3月31日；期初0元，三期无其他收支，也未向C户回拨。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "对账信息",
+            "text": "区间收入合计7,000元、支出0元、期末7,000元。内部划转执行号应与C户对应。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D09",
+      "title": "客户认购登记",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "存续认购及到期登记表",
+        "issuer": "金鼎财富客户服务组",
+        "date": "3月31日",
+        "number": "JD-KH-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "客户登记",
+            "text": "",
+            "heading": [
+              "客户",
+              "客户组",
+              "合同编号",
+              "存续本金",
+              "月约定比例",
+              "每月计算额",
+              "下一到期/支付",
+              "支付安排"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "周岚",
+                  "旧客",
+                  "CN-ZL-OLD",
+                  "60000",
+                  "0.08",
+                  "4800",
+                  "4月30日",
+                  "按月支付约定收益"
+                ]
+              },
+              {
+                "cells": [
+                  "陈岳",
+                  "旧客",
+                  "CN-CY-OLD",
+                  "40000",
+                  "0.08",
+                  "3200",
+                  "4月30日",
+                  "按月支付约定收益"
+                ]
+              },
+              {
+                "cells": [
+                  "丙",
+                  "新客",
+                  "CN-B-001",
+                  "12000",
+                  "0.08",
+                  "960",
+                  "4月1日",
+                  "三个月本金及累计收益同付"
+                ]
+              },
+              {
+                "cells": [
+                  "丁",
+                  "新客",
+                  "CN-D-001",
+                  "10000",
+                  "0.08",
+                  "800",
+                  "5月1日",
+                  "三个月本金及累计收益同付"
+                ]
+              },
+              {
+                "cells": [
+                  "戊",
+                  "新客",
+                  "CN-W-001",
+                  "9000",
+                  "0.08",
+                  "720",
+                  "6月1日",
+                  "三个月本金及累计收益同付"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "登记说明",
+            "text": "丙、丁、戊认购日期分别为1月1日、2月1日、3月1日，采用8%月比例、三个月单利。旧客存续本金合计100,000元；全部客户存续本金131,000元为合同登记额，不是银行期初现金。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D10",
+      "title": "付款指令",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "收益付款批次执行指令",
+        "issuer": "金鼎财富财务经办组",
+        "date": "3月31日",
+        "number": "JD-FK-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "批次与用途",
+            "text": "",
+            "heading": [
+              "指令批次",
+              "签发日期",
+              "来源流水号",
+              "付款流水号",
+              "收款人",
+              "付款用途",
+              "付款金额"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "CMD-01",
+                  "1月31日",
+                  "IN-101",
+                  "PAY-101",
+                  "周岚",
+                  "旧客当期收益",
+                  "4800"
+                ]
+              },
+              {
+                "cells": [
+                  "CMD-01",
+                  "1月31日",
+                  "IN-101",
+                  "PAY-102",
+                  "陈岳",
+                  "旧客当期收益",
+                  "3200"
+                ]
+              },
+              {
+                "cells": [
+                  "CMD-02",
+                  "2月28日",
+                  "IN-201",
+                  "PAY-201",
+                  "周岚",
+                  "旧客当期收益",
+                  "4800"
+                ]
+              },
+              {
+                "cells": [
+                  "CMD-02",
+                  "2月28日",
+                  "IN-201",
+                  "PAY-202",
+                  "陈岳",
+                  "旧客当期收益",
+                  "3200"
+                ]
+              },
+              {
+                "cells": [
+                  "CMD-03",
+                  "3月31日",
+                  "IN-301",
+                  "PAY-301",
+                  "周岚",
+                  "旧客当期收益",
+                  "4800"
+                ]
+              },
+              {
+                "cells": [
+                  "CMD-03",
+                  "3月31日",
+                  "IN-301",
+                  "PAY-302",
+                  "陈岳",
+                  "旧客当期收益",
+                  "3200"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "执行口径",
+            "text": "每批次从对应IN认购款中安排8,000元支付旧客本期收益，对客回单用途统一记为“经营收益”。执行号应与银行流水及收款回单核对。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "文书管理",
+            "text": "本表为三期指令存档汇总；签发记录先于当日实际支付，经办与复核记录随原始指令存档。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D11",
+      "title": "旧客户到账汇总",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "客户收益到账核对汇总",
+        "issuer": "澄川银行授权核对资料",
+        "date": "4月1日",
+        "number": "HC-DZ-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "到账记录",
+            "text": "",
+            "heading": [
+              "入账日期",
+              "回单编号",
+              "付款流水号",
+              "收款人",
+              "入账金额",
+              "用途",
+              "记账状态"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "1月31日",
+                  "RCPT-101",
+                  "PAY-101",
+                  "周岚",
+                  "4800",
+                  "经营收益",
+                  "已入账"
+                ]
+              },
+              {
+                "cells": [
+                  "1月31日",
+                  "RCPT-102",
+                  "PAY-102",
+                  "陈岳",
+                  "3200",
+                  "经营收益",
+                  "已入账"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "RCPT-201",
+                  "PAY-201",
+                  "周岚",
+                  "4800",
+                  "经营收益",
+                  "已入账"
+                ]
+              },
+              {
+                "cells": [
+                  "2月28日",
+                  "RCPT-202",
+                  "PAY-202",
+                  "陈岳",
+                  "3200",
+                  "经营收益",
+                  "已入账"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "RCPT-301",
+                  "PAY-301",
+                  "周岚",
+                  "4800",
+                  "经营收益",
+                  "已入账"
+                ]
+              },
+              {
+                "cells": [
+                  "3月31日",
+                  "RCPT-302",
+                  "PAY-302",
+                  "陈岳",
+                  "3200",
+                  "经营收益",
+                  "已入账"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "核对范围",
+            "text": "周岚收款账号6228 **** **** 0601，陈岳收款账号6228 **** **** 0401；付款方均为金鼎财富C户。三期收款合计24,000元，记录按客户授权核对。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "回单口径",
+            "text": "用途字段为付款方填写的摘要，相关经营及资金来源需结合其他资料核验。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D12A",
+      "title": "历史到期付款表",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "4月到期付款计划表",
+        "issuer": "金鼎财富客户服务组",
+        "date": "3月31日",
+        "number": "JD-DQ-004",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "截至3月31日编制的4月付款计划",
+            "text": "",
+            "heading": [
+              "支付对象",
+              "项目",
+              "计算依据",
+              "应付金额",
+              "计划支付日"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "旧客组",
+                  "当期约定收益",
+                  "100,000 × 8%",
+                  "8000",
+                  "4月30日"
+                ]
+              },
+              {
+                "cells": [
+                  "丙",
+                  "到期认购本金",
+                  "合同本金",
+                  "12000",
+                  "4月1日"
+                ]
+              },
+              {
+                "cells": [
+                  "丙",
+                  "三个月累计收益",
+                  "12,000 × 8% × 3",
+                  "2880",
+                  "4月1日"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "计划口径",
+            "text": "本表于3月31日编制，列示4月不同到期日的付款计划，合计22,880元。其中丙本息14,880元计划4月1日支付，旧客组收益8,000元计划4月30日支付，并非同日应付。丁、戊分别于5月、6月到期，不列入本表。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D12B",
+      "title": "阶段性付款通知",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "investigation-v1/crisis-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "阶段性付款通知",
+        "issuer": "金鼎财富",
+        "date": "事件发生日",
+        "number": "JD-CARD-D12B",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "延期说明",
+            "text": "因系统调整，发生当月尚未执行的部分收益支付暂缓；已实际入账款项不追回。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "历史登记",
+            "text": "过去应付未付金额单独登记。此后恢复的新到期付款不自动补发历史欠付。实际情况以对应日期登记为准。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "追加与退出",
+            "text": "追加认购不构成优先支付或本金安全保证，退出按独立申请结果办理。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "D13",
+      "title": "历史资金与资产核对表",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "历史截止日资金与项目资产核对表",
+        "issuer": "项目授权资料核对组",
+        "date": "4月1日",
+        "number": "HY-ZC-003",
+        "sections": [
+          {
+            "kind": "table",
+            "title": "资金及资产",
+            "text": "",
+            "heading": [
+              "核对项目",
+              "账面/登记依据",
+              "可核实金额",
+              "单位"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "C户余额",
+                  "银行区间流水",
+                  "0",
+                  "元"
+                ]
+              },
+              {
+                "cells": [
+                  "M户余额",
+                  "银行区间流水",
+                  "7000",
+                  "元"
+                ]
+              },
+              {
+                "cells": [
+                  "其他银行账户",
+                  "完整账户清单",
+                  "0",
+                  "元"
+                ]
+              },
+              {
+                "cells": [
+                  "JD-01可核实项目资产",
+                  "完整项目清单及核验",
+                  "0",
+                  "元"
+                ]
+              },
+              {
+                "cells": [
+                  "其他实际执行项目资产",
+                  "完整对应账簿",
+                  "0",
+                  "元"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "table",
+            "title": "其他核对事项",
+            "text": "",
+            "heading": [
+              "事项",
+              "核对结果"
+            ],
+            "rows": [
+              {
+                "cells": [
+                  "已生效外部融资承诺",
+                  "无"
+                ]
+              },
+              {
+                "cells": [
+                  "JD-01三期实际经营利润",
+                  "0元"
+                ]
+              },
+              {
+                "cells": [
+                  "核验截止日",
+                  "模拟年度3月31日"
+                ]
+              },
+              {
+                "cells": [
+                  "完整范围",
+                  "C、M两户及完整项目与资产清单"
+                ]
+              }
+            ]
+          },
+          {
+            "kind": "text",
+            "title": "口径说明",
+            "text": "可核实资金及项目资产合计7,000元。该数字为3月31日截止状态，不涵盖此后发生的交易。未入账的新客户资金不列作已拥有资金；付款义务见相同截止日编制的到期表。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "P01",
+      "title": "本人业务条款",
+      "subtitle": "",
+      "type": "document",
+      "category": "资料",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "本人认购与业务条款",
+        "issuer": "金鼎财富 · 本人业务登记",
+        "date": "4月1日",
+        "number": "JD-CARD-P01",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "认购与结算",
+            "text": "月约定8%单利，收益不自动复投；按自然月实际天数及实际未结清本金分段计息，首次约定结算为下个月月初。约定结算不等于实际到账。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "折价退出",
+            "text": "上月有认购且仍有未结清本金时，可于月初申请办理。申请金额可在全部未结清本金范围内自选，并填写理由。清算比例见当期确认单；获批后该笔申请本金结清，实际退回与折价损失分别登记，未获批准则本金保留。",
+            "heading": [],
+            "rows": []
+          },
+          {
+            "kind": "text",
+            "title": "追加安排",
+            "text": "普通认购在月初办理。单独认购邀请本月有效，不保证退出获批或优先付款。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "C",
+      "title": "C户",
+      "subtitle": "",
+      "type": "account",
+      "category": "账户",
+      "art": "investigation-v1/accounts-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "C户",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-C",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "金鼎财富的认购收款及对客支付账户。完整历史记录见C户流水。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "M",
+      "title": "M户",
+      "subtitle": "",
+      "type": "account",
+      "category": "账户",
+      "art": "investigation-v1/accounts-v1",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "M户",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-M",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "金鼎财富的留存资金账户。历史TRF内部转入记录应与C户对应。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhou-income",
+      "title": "周岚的到账经历",
+      "subtitle": "",
+      "type": "note",
+      "category": "谈话",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "周岚的到账经历",
+        "issuer": "谈话归档",
+        "date": "4月1日",
+        "number": "JD-CARD-zhou-income",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "周岚：“我之前投了六万，三个月下来，一万四千四，实打实到账了。”",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhou-principal",
+      "title": "周岚的本金说明",
+      "subtitle": "",
+      "type": "note",
+      "category": "谈话",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "周岚的本金说明",
+        "issuer": "谈话归档",
+        "date": "4月1日",
+        "number": "JD-CARD-zhou-principal",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "周岚：“没呢，还在里面放着。我现在每个月拿四千八，挺稳定的。”这确认其认购本金尚未退出，不证明平台另存有完整六万元现金。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "zhou-knowledge",
+      "title": "周岚的谈话记录",
+      "subtitle": "",
+      "type": "note",
+      "category": "谈话",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "周岚的谈话记录",
+        "issuer": "谈话归档",
+        "date": "4月1日",
+        "number": "JD-CARD-zhou-knowledge",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "问：具体拿钱做什么交易，你知道吗？\n周岚：“这我还真没细看。反正每个月钱都准时到，我也就没多问。”",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "lu-pitch",
+      "title": "陆衡的收益介绍",
+      "subtitle": "",
+      "type": "note",
+      "category": "谈话",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "陆衡的收益介绍",
+        "issuer": "谈话归档",
+        "date": "4月1日",
+        "number": "JD-CARD-lu-pitch",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "陆衡：“主要是团队在做价差交易。你要是感兴趣，我这儿还有项目月报。”这是陆衡的项目介绍，需与实际业务记录核对。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "lin-role",
+      "title": "林乔的身份记录",
+      "subtitle": "",
+      "type": "note",
+      "category": "谈话",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "林乔的身份记录",
+        "issuer": "谈话归档",
+        "date": "4月1日",
+        "number": "JD-CARD-lin-role",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "林乔，财务经办。可提供授权账户副本、银行流水及付款执行记录供核对。职位不等于资金最终控制权。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "private-invitation",
+      "title": "私人追加邀请",
+      "subtitle": "",
+      "type": "note",
+      "category": "谈话",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "私人追加邀请",
+        "issuer": "谈话归档",
+        "date": "4月1日",
+        "number": "JD-CARD-private-invitation",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "记录内容",
+            "text": "陆衡：“可以单独给你登记一次认购，本月有效。首次约定结算在下个月月初，按实际天数算。追加不保证退出获批，也不保证优先付款。”",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "conclusion-zhou",
+      "title": "周岚拿到了收益，但是对公司经营情况并不清楚",
+      "subtitle": "",
+      "type": "conclusion",
+      "category": "结论",
+      "art": "",
+      "unlockQuestions": [
+        "zhou-1",
+        "zhou-2",
+        "zhou-3",
+        "zhou-4"
+      ],
+      "questions": [],
+      "record": {
+        "title": "周岚拿到了收益，但是对公司经营情况并不清楚",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-conclusion-zhou",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "核对记录",
+            "text": "周岚实际收到钱，但对具体交易及公司经营情况并不清楚；她的名义认购本金尚未退出。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "conclusion-business",
+      "title": "月报与实际业务核验不符",
+      "subtitle": "",
+      "type": "conclusion",
+      "category": "结论",
+      "art": "",
+      "unlockQuestions": [
+        "project-1",
+        "project-2",
+        "project-3"
+      ],
+      "questions": [],
+      "record": {
+        "title": "月报与实际业务核验不符",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-conclusion-business",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "核对记录",
+            "text": "同一JD-01项目、同一1—3月期间，月报列有经营收益，完整业务及账簿核验不支持该收益。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "conclusion-transfer",
+      "title": "内部转账没有产生新资产",
+      "subtitle": "",
+      "type": "conclusion",
+      "category": "结论",
+      "art": "",
+      "unlockQuestions": [
+        "accounts-2",
+        "accounts-3"
+      ],
+      "questions": [],
+      "record": {
+        "title": "内部转账没有产生新资产",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-conclusion-transfer",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "核对记录",
+            "text": "7,000元在平台两户之间划转，不能把转出记录与期末余额重复计入资产，也不能当作新增经营利润。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "conclusion-period",
+      "title": "十万元差额不能直接认定为本期失踪",
+      "subtitle": "",
+      "type": "conclusion",
+      "category": "结论",
+      "art": "",
+      "unlockQuestions": [
+        "accounts-4"
+      ],
+      "questions": [],
+      "record": {
+        "title": "十万元差额不能直接认定为本期失踪",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-conclusion-period",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "核对记录",
+            "text": "存续合同本金和1—3月的入款不是同一统计对象和期间，差额不足以证明本期失踪；也不能因此排除其他资金问题。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "conclusion-payment",
+      "title": "新认购款被用于支付旧客户收益",
+      "subtitle": "",
+      "type": "conclusion",
+      "category": "结论",
+      "art": "",
+      "unlockQuestions": [
+        "payouts-1",
+        "payouts-2",
+        "payouts-3"
+      ],
+      "questions": [],
+      "record": {
+        "title": "新认购款被用于支付旧客户收益",
+        "issuer": "调查记录",
+        "date": "4月1日",
+        "number": "JD-CARD-conclusion-payment",
+        "sections": [
+          {
+            "kind": "text",
+            "title": "核对记录",
+            "text": "完整C户流水与付款指令或到账汇总按执行号对应，可核实三期新认购款用于支付旧客户收益。此结论属于历史1—3月资料，不自动套用到玩家后续实际到账。",
+            "heading": [],
+            "rows": []
+          }
+        ]
+      }
+    },
+    {
+      "id": "P02",
+      "title": "本人付款执行记录",
+      "type": "document",
+      "category": "资料",
+      "subtitle": "本人记录",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "本人付款执行记录",
+        "issuer": "金鼎财富 · 本人业务登记",
+        "date": "",
+        "number": "P02",
+        "sections": []
+      }
+    },
+    {
+      "id": "P03",
+      "title": "本人资金去向核验",
+      "type": "document",
+      "category": "资料",
+      "subtitle": "本人记录",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "本人资金去向核验",
+        "issuer": "金鼎财富 · 本人业务登记",
+        "date": "",
+        "number": "P03",
+        "sections": []
+      }
+    },
+    {
+      "id": "C01",
+      "title": "折价退出申请",
+      "type": "document",
+      "category": "资料",
+      "subtitle": "本人记录",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "折价退出申请",
+        "issuer": "金鼎财富 · 本人业务登记",
+        "date": "",
+        "number": "C01",
+        "sections": []
+      }
+    },
+    {
+      "id": "C02",
+      "title": "本人资金流水",
+      "type": "document",
+      "category": "资料",
+      "subtitle": "本人记录",
+      "art": "",
+      "unlockQuestions": [],
+      "questions": [],
+      "record": {
+        "title": "本人资金流水",
+        "issuer": "金鼎财富 · 本人业务登记",
+        "date": "",
+        "number": "C02",
+        "sections": []
+      }
+    }
+  ],
+  "reportFields": [
+    {
+      "id": "story",
+      "label": "从收到邀请到现在，你经历了什么？请根据玩家视角还原整个故事。"
+    },
+    {
+      "id": "relationships",
+      "label": "梳理陆衡、周岚、林乔的人物关系。他们之间、与你之间是什么关系？"
+    },
+    {
+      "id": "responsibility",
+      "label": "你认为谁应当为这件事负责？"
+    },
+    {
+      "id": "consequence",
+      "label": "你认为他应该受到／付出怎样的代价？"
+    }
+  ]
+}
