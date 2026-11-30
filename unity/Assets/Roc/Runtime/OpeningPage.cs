@@ -65,7 +65,7 @@ namespace Roc
                 .Where(line => !string.IsNullOrEmpty(line.voice))
                 .Select(line => new VoiceBinding { id = line.voice, clip = RocUi.Audio(line.voice) })
                 .ToArray();
-            documents = DocumentIds.Select(id => StoryLayout.Texture("reception/documents/" + id)).ToArray();
+            documents = DocumentIds.Select(id => StoryLayout.Texture("materials/" + id + "_p1")).ToArray();
             typewriter = RocUi.Audio("prologue/typewriter");
             door = RocUi.Audio("prologue/entry-door");
             paper = RocUi.Audio("reception/audio/paper-flip");
@@ -182,7 +182,7 @@ namespace Roc
             StoryLayout.Panel(documentLayer.transform, "阅读底衬", new Color32(34, 37, 31, 255), 266, 113, 1068, 736);
             documentScroll = StoryLayout.Scroll(documentLayer.transform, "可滚动资料", 310, 122, 980, 720);
             documentPicture = RocUi.Rect(documentScroll.content, "资料照片", Vector2.zero, Vector2.one).gameObject.AddComponent<RawImage>();
-            documentPicture.color = RocUi.Paper;
+            documentPicture.color = Color.white;
             documentPicture.raycastTarget = false;
             letterLayer.SetActive(false);
             envelopeLayer.SetActive(false);

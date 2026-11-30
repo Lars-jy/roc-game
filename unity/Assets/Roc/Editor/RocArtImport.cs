@@ -45,9 +45,14 @@ namespace Roc.EditorTools
 
             var mobile = texture.GetPlatformTextureSettings("Android");
             mobile.overridden = true;
-            mobile.maxTextureSize = 2048;
-            mobile.format = TextureImporterFormat.ETC2_RGBA8;
-            mobile.compressionQuality = 90;
+            bool isUi = assetPath.StartsWith("Assets/Resources/Roc/Art/UI/", StringComparison.Ordinal);
+            bool isMaterial = assetPath.StartsWith("Assets/Resources/Roc/Art/materials/", StringComparison.Ordinal);
+            bool isLargeBg = assetPath.Contains("/branding/") || assetPath.Contains("/receipt-window-v1/") || assetPath.Contains("/characters-room-v1/") || assetPath.Contains("/ending-demo/");
+            mobile.maxTextureSize = isUi ? 512 : 1024;
+            mobile.format = isUi ? TextureImporterFormat.ASTC_6x6
+                : (isMaterial || isLargeBg) ? TextureImporterFormat.ASTC_8x8
+                : TextureImporterFormat.ASTC_6x6;
+            mobile.compressionQuality = 50;
             texture.SetPlatformTextureSettings(mobile);
         }
 
@@ -55,14 +60,26 @@ namespace Roc.EditorTools
         {
             if (!IsArt) return;
             var audio = (AudioImporter)assetImporter;
-            var choice = audio.defaultSampleSettings;
             bool longTrack = assetPath.Contains("/music/") || assetPath.Contains("/ending-demo/");
+            var choice = audio.defaultSampleSettings;
             choice.loadType = longTrack ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad;
             choice.compressionFormat = AudioCompressionFormat.Vorbis;
             choice.quality = longTrack ? .52f : .72f;
             choice.sampleRateSetting = AudioSampleRateSetting.PreserveSampleRate;
             audio.defaultSampleSettings = choice;
             audio.loadInBackground = longTrack;
+
+            // Compact mobile audio settings for Android APK (< 50 MB target) without affecting PC quality
+            if (!longTrack) audio.forceToMono = true;
+            var android = new AudioImporterSampleSettings
+            {
+                loadType = longTrack ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad,
+                compressionFormat = AudioCompressionFormat.Vorbis,
+                quality = longTrack ? .16f : .20f,
+                sampleRateSetting = AudioSampleRateSetting.OverrideSampleRate,
+                sampleRateOverride = longTrack ? 32000u : 22050u
+            };
+            audio.SetOverrideSampleSettings("Android", android);
         }
 
         [MenuItem("R.O.C./重导入原生素材")]
