@@ -45,14 +45,41 @@ namespace Roc.EditorTools
 
             var mobile = texture.GetPlatformTextureSettings("Android");
             mobile.overridden = true;
+            bool isCover = assetPath.Contains("/branding/");
             bool isUi = assetPath.StartsWith("Assets/Resources/Roc/Art/UI/", StringComparison.Ordinal);
             bool isMaterial = assetPath.StartsWith("Assets/Resources/Roc/Art/materials/", StringComparison.Ordinal);
-            bool isLargeBg = assetPath.Contains("/branding/") || assetPath.Contains("/receipt-window-v1/") || assetPath.Contains("/characters-room-v1/") || assetPath.Contains("/ending-demo/");
-            mobile.maxTextureSize = isUi ? 512 : 1024;
-            mobile.format = isUi ? TextureImporterFormat.ASTC_6x6
-                : (isMaterial || isLargeBg) ? TextureImporterFormat.ASTC_8x8
-                : TextureImporterFormat.ASTC_6x6;
-            mobile.compressionQuality = 50;
+            bool isEnding = assetPath.Contains("/ending-demo/");
+            if (isCover)
+            {
+                // Keep start screen cover, title lettering & prism layers razor-sharp HD
+                mobile.maxTextureSize = 2048;
+                mobile.format = TextureImporterFormat.ASTC_4x4;
+                mobile.compressionQuality = 85;
+            }
+            else if (isUi)
+            {
+                mobile.maxTextureSize = 1024;
+                mobile.format = TextureImporterFormat.ASTC_4x4;
+                mobile.compressionQuality = 75;
+            }
+            else if (isMaterial)
+            {
+                mobile.maxTextureSize = 1024;
+                mobile.format = TextureImporterFormat.ASTC_6x6;
+                mobile.compressionQuality = 70;
+            }
+            else if (isEnding)
+            {
+                mobile.maxTextureSize = 1024;
+                mobile.format = TextureImporterFormat.ASTC_8x8;
+                mobile.compressionQuality = 55;
+            }
+            else
+            {
+                mobile.maxTextureSize = 1024;
+                mobile.format = TextureImporterFormat.ASTC_6x6;
+                mobile.compressionQuality = 65;
+            }
             texture.SetPlatformTextureSettings(mobile);
         }
 
@@ -69,13 +96,13 @@ namespace Roc.EditorTools
             audio.defaultSampleSettings = choice;
             audio.loadInBackground = longTrack;
 
-            // Compact mobile audio settings for Android APK (< 50 MB target) without affecting PC quality
+            // Balanced mobile audio (~47-48 MB total APK) without affecting PC quality
             if (!longTrack) audio.forceToMono = true;
             var android = new AudioImporterSampleSettings
             {
                 loadType = longTrack ? AudioClipLoadType.Streaming : AudioClipLoadType.DecompressOnLoad,
                 compressionFormat = AudioCompressionFormat.Vorbis,
-                quality = longTrack ? .16f : .20f,
+                quality = longTrack ? .20f : .24f,
                 sampleRateSetting = AudioSampleRateSetting.OverrideSampleRate,
                 sampleRateOverride = longTrack ? 32000u : 22050u
             };
